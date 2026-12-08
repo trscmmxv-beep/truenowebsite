@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "speed",
+    "name": "Speed",
+    "tagline": "Race the clock. Then race the field.",
+    "audience": "For skaters who want to go fast and want a start line to prove it.",
+    "description": "Inline speed skating is Trueno's home discipline and the one with the deepest competitive ladder in India: school, district, state, national. We coach it from a first push to a timed race, and we enter skaters into the right event at the right time.",
+    "practises": [
+      "Double push and low stance",
+      "Starts, cornering and crossovers",
+      "Pack skating and overtaking",
+      "Aerobic and anaerobic conditioning",
+      "Time trials and race-day routine"
+    ],
+    "progression": "Learn to skate → Intermediate → Advanced → Competitive squad. A skater moves up on skill tests set by the coach, not on age or fees.",
+    "ageRange": "3+ (competitive squad from 8)",
+    "formats": ["academy", "school", "clinic", "camp"],
+    "image": "ph-speed",
+    "order": 1
+  },
+  {
+    "slug": "artistic",
+    "name": "Artistic",
+    "tagline": "Strength, balance and a routine to music.",
+    "audience": "For skaters who want control and expression more than raw speed.",
+    "description": "Artistic roller skating builds edges, spins, jumps and footwork into a choreographed programme. It is the most technical discipline we coach and the one parents most often underestimate: it needs the strength of a gymnast and the timing of a dancer.",
+    "practises": [
+      "Edges, turns and footwork sequences",
+      "Spins and basic jumps",
+      "Posture, extension and musicality",
+      "Programme construction for competition",
+      "Off-skate flexibility and core work"
+    ],
+    "progression": "Foundation → Freeskating levels → Competitive programme. Skaters test through levels and enter state and national artistic events when ready.",
+    "ageRange": "5+",
+    "formats": ["academy", "clinic", "camp"],
+    "image": "ph-artistic",
+    "order": 2
+  },
+  {
+    "slug": "skateboarding",
+    "name": "Skateboarding",
+    "tagline": "An Olympic sport. Coached, not copied from videos.",
+    "audience": "For kids who already push around on a board and parents who want it taught safely.",
+    "description": "Skateboarding has been Olympic since Tokyo 2020 and is growing faster than any other wheel sport in India. Trueno coaches it the way we coach skating: helmet on, skills in order, falls practised before tricks are attempted.",
+    "practises": [
+      "Stance, pushing, carving and stopping",
+      "Falling safely and bailing a trick",
+      "Ollies, kickturns and manuals",
+      "Ramps, transitions and basic street features",
+      "Session etiquette at a park"
+    ],
+    "progression": "Roll → Ride → Trick. Skaters move from flat ground to ramps once they can stop and fall on command.",
+    "ageRange": "6+",
+    "formats": ["academy", "clinic", "camp"],
+    "image": "ph-skateboarding",
+    "order": 3
+  },
+  {
+    "slug": "slalom",
+    "name": "Slalom",
+    "tagline": "Twenty cones. One line. No contact.",
+    "audience": "For skaters who want precision and footwork, on inline skates.",
+    "description": "Freestyle slalom is skating through lines of cones set 50, 80 and 120 cm apart, linking tricks without touching one. It rewards balance and repetition over power, which makes it a strong second discipline for speed skaters and a first discipline for younger children.",
+    "practises": [
+      "One-foot and crossover lines",
+      "Heel-toe, eagle and sitting tricks",
+      "Spins and transitions between lines",
+      "Speed slalom through 20 cones",
+      "Routine building for battle and classic formats"
+    ],
+    "progression": "Basic lines → Trick families → Classic and battle routines. Skaters are assessed on clean cone counts.",
+    "ageRange": "5+",
+    "formats": ["academy", "clinic", "camp"],
+    "image": "ph-slalom",
+    "order": 4
+  }
+]

@@ -1,0 +1,262 @@
+{
+  "ph-speed": {
+    "width": 1600,
+    "height": 1067,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/12912640/ — Skaters racing on a road, Surat. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/12912640/pexels-photo-12912640.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/12912640/pexels-photo-12912640.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-speed-2": {
+    "width": 1600,
+    "height": 2839,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/14746592/ — Inline skater crouched for speed. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/14746592/pexels-photo-14746592.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/14746592/pexels-photo-14746592.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-artistic": {
+    "width": 1600,
+    "height": 2397,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/38562759/ — Girl performing artistic roller skating indoors. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/38562759/pexels-photo-38562759.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/38562759/pexels-photo-38562759.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-artistic-2": {
+    "width": 1600,
+    "height": 1280,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/32273224/ — Artistic roller skating pose, indoor rink. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/32273224/pexels-photo-32273224.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/32273224/pexels-photo-32273224.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-skateboarding": {
+    "width": 1600,
+    "height": 2400,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/32435746/ — Skateboarder mid-trick at a skate park. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/32435746/pexels-photo-32435746.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/32435746/pexels-photo-32435746.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-skateboarding-2": {
+    "width": 1600,
+    "height": 2845,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/19041044/ — Skateboarder jumping at a skate park. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/19041044/pexels-photo-19041044.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/19041044/pexels-photo-19041044.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-slalom": {
+    "width": 1600,
+    "height": 1067,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/36520951/ — Roller skating practice through cones. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/36520951/pexels-photo-36520951.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/36520951/pexels-photo-36520951.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-learn": {
+    "width": 1600,
+    "height": 2400,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/19775618/ — Child skating on inline skates, Mumbai. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/19775618/pexels-photo-19775618.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/19775618/pexels-photo-19775618.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-gear": {
+    "width": 1600,
+    "height": 2400,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/19775530/ — Inline skates and helmet on a rink, Mumbai. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/19775530/pexels-photo-19775530.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/19775530/pexels-photo-19775530.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-school": {
+    "width": 1600,
+    "height": 1067,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/40431257/ — Youth roller skating practice, group. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/40431257/pexels-photo-40431257.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/40431257/pexels-photo-40431257.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-academy": {
+    "width": 1600,
+    "height": 1067,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/12912488/ — Two skaters training on a city road, Surat. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/12912488/pexels-photo-12912488.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/12912488/pexels-photo-12912488.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-camp": {
+    "width": 1600,
+    "height": 975,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/36678658/ — Group of inline skaters on a street. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/36678658/pexels-photo-36678658.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/36678658/pexels-photo-36678658.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  },
+  "ph-events": {
+    "width": 1600,
+    "height": 1055,
+    "blurDataURL": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3Crect width='1' height='1' fill='%23191512'/%3E%3C/svg%3E",
+    "credit": "Pexels — https://www.pexels.com/photo/4584509/ — Athletes in an inline skating race. Free licence; replace with Trueno's own photo.",
+    "formats": {
+      "avif": [],
+      "webp": [],
+      "jpeg": [
+        {
+          "width": 1600,
+          "src": "https://images.pexels.com/photos/4584509/pexels-photo-4584509.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        },
+        {
+          "width": 800,
+          "src": "https://images.pexels.com/photos/4584509/pexels-photo-4584509.jpeg?auto=compress&cs=tinysrgb&w=800"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Local-dev values for the four secrets documented in README.md.
+# Copy to .dev.vars (gitignored) and fill in real values.
+GOOGLE_SA_KEY={"client_email":"...","private_key":"..."}
+SHEET_ID=
+RESEND_KEY=
+TURNSTILE_SECRET=

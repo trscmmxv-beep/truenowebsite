@@ -1,0 +1,90 @@
+@import "tailwindcss" source(".");
+
+@theme {
+  /* Colour — the three colours of the crest, plus two neutrals. Do not add a sixth.
+     carbon  = base: dark bands, body text
+     thunder = primary action: buttons, big numerals, highlight words
+     red     = marks: section indices, labels, tags, rules, hover states. Never a static button fill. */
+  --color-carbon: #191512;
+  --color-thunder: #fcdb00;
+  --color-red: #da251c;
+  --color-mist: #f4f2ef;
+  --color-ash: #6b655e;
+  --color-line: #e5e1dc;
+
+  /* Type — condensed heavy display for headlines (uppercase), Inter for everything else */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-display: "Barlow Condensed", "Archivo", ui-sans-serif, system-ui, sans-serif;
+
+  --text-h1: clamp(3.25rem, 9vw, 7.5rem);
+  --text-h1--line-height: 0.92;
+  --text-h1--letter-spacing: -0.01em;
+  --text-h2: clamp(2.5rem, 5.5vw, 4.5rem);
+  --text-h2--line-height: 0.95;
+  --text-h2--letter-spacing: -0.01em;
+  --text-h3: 1.625rem;
+  --text-h3--line-height: 1.05;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.6;
+  --text-eyebrow: 0.8125rem;
+  --text-eyebrow--letter-spacing: 0.14em;
+}
+
+html,
+body {
+  background-color: var(--color-white);
+  color: var(--color-carbon);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+/* Display type is always set in caps — do it once here rather than on every heading. */
+.font-display {
+  text-transform: uppercase;
+}
+
+/* <picture> is inline by default, which breaks h-full/w-full on the <img> inside it.
+   display: contents makes the img size against the real container. */
+picture {
+  display: contents;
+}
+
+/* Angled cut used on photo blocks and bands — the one shape motif on the site. */
+.cut-tr {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2.5rem), calc(100% - 2.5rem) 100%, 0 100%);
+}
+.cut-bl {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 2.5rem 100%, 0 calc(100% - 2.5rem));
+}
+
+/* Hairline rule with a red tick — section dividers. */
+.rule-tick {
+  position: relative;
+  border-top: 1px solid var(--color-line);
+}
+.rule-tick::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: 3rem;
+  height: 3px;
+  background: var(--color-red);
+}
+
+/* Keyboard focus — red, visible, consistent. */
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid var(--color-red);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

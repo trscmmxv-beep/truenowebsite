@@ -1,0 +1,84 @@
+[
+  {
+    "slug": "mpower-championship-2025",
+    "title": "1st M-Power Roller Skating Championship",
+    "institution": "Trueno Sports × M-Power",
+    "city": "Durg",
+    "date": "2025",
+    "kind": "event",
+    "cover": "events-mpower-championship-2025-dsc-5274",
+    "images": [
+      "events-mpower-championship-2025-dsc-5274",
+      "events-mpower-championship-2025-dsc-5309",
+      "events-mpower-championship-2025-dsc-5350",
+      "events-mpower-championship-2025-dsc-5413",
+      "events-mpower-championship-2025-dsc-5638",
+      "events-mpower-championship-2025-dsc-5804",
+      "events-mpower-championship-2025-dsc-5999"
+    ]
+  },
+  {
+    "slug": "state-championship-2024",
+    "title": "17th State Roller Skating Championship",
+    "institution": "Chhattisgarh Roller Skating Association",
+    "city": "Raipur",
+    "date": "2024",
+    "kind": "event",
+    "cover": "events-state-championship-2024-dsc-3999",
+    "images": [
+      "events-state-championship-2024-dsc-3999",
+      "events-state-championship-2024-dsc-4053",
+      "events-state-championship-2024-dsc-4245",
+      "events-state-championship-2024-dsc-4524",
+      "events-state-championship-2024-dsc-4590",
+      "events-state-championship-2024-dsc-4697",
+      "events-state-championship-2024-dsc-4890"
+    ]
+  },
+  {
+    "slug": "ideal-international-school-durg",
+    "title": "Camp at Ideal International School",
+    "institution": "Ideal International School",
+    "city": "Durg",
+    "kind": "camp",
+    "cover": "camps-ideal-international-school-img-7198",
+    "images": [
+      "camps-ideal-international-school-img-7198",
+      "camps-ideal-international-school-img-7451",
+      "camps-ideal-international-school-img-7455",
+      "camps-ideal-international-school-img-7465"
+    ]
+  },
+  {
+    "slug": "neeraj-public-school-rajnandgaon",
+    "title": "Camp at Neeraj Public School",
+    "institution": "Neeraj Public School",
+    "city": "Rajnandgaon",
+    "kind": "camp",
+    "cover": "camps-neeraj-public-school-rajnandgaon-img-7222",
+    "images": [
+      "camps-neeraj-public-school-rajnandgaon-img-7222",
+      "camps-neeraj-public-school-rajnandgaon-img-7224",
+      "camps-neeraj-public-school-rajnandgaon-img-7228",
+      "camps-neeraj-public-school-rajnandgaon-img-7234",
+      "camps-neeraj-public-school-rajnandgaon-img-7269",
+      "camps-neeraj-public-school-rajnandgaon-img-7345",
+      "camps-neeraj-public-school-rajnandgaon-img-7438"
+    ]
+  },
+  {
+    "slug": "millennium-school-dhamtari",
+    "title": "Camp at Millennium School",
+    "institution": "Millennium School",
+    "city": "Dhamtari",
+    "kind": "camp",
+    "cover": "camps-millennium-school-dhamtari-img-7538",
+    "images": [
+      "camps-millennium-school-dhamtari-dabz4279",
+      "camps-millennium-school-dhamtari-img-7538",
+      "camps-millennium-school-dhamtari-img-7542",
+      "camps-millennium-school-dhamtari-img-7562",
+      "camps-millennium-school-dhamtari-img-7575"
+    ]
+  }
+]
