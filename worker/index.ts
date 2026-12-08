@@ -1,0 +1,132 @@
+import { createRequestHandler } from "react-router";
+import { EnquirySchema, HostEventSchema, type Enquiry, type HostEvent } from "../app/lib/schemas";
+import { verifyTurnstile } from "./turnstile";
+import { appendEnquiryRow, appendHostEventRow } from "./google-sheets";
+import { sendEnquiryNotification, sendEnquiryAutoReply, sendHostEventNotification } from "./email";
+
+const requestHandler = createRequestHandler(
+  () => import("virtual:react-router/server-build"),
+  import.meta.env.MODE,
+);
+
+// BUILD-SPEC.md §7.3 steps 3–4 — run in the background so a slow Sheets call
+// never delays the response, and the notification still fires if the Sheets
+// append fails (losing a lead to a Sheets outage is the costly failure mode).
+async function recordAndNotify(env: Env, enquiry: Enquiry): Promise<void> {
+  try {
+    await appendEnquiryRow(env, enquiry);
+  } catch (err) {
+    console.error("Sheets append failed", err);
+  }
+  try {
+    await sendEnquiryNotification(env, enquiry);
+  } catch (err) {
+    console.error("Enquiry notification email failed", err);
+  }
+}
+
+async function handleEnquiry(
+  request: Request,
+  env: Env,
+  ctx: ExecutionContext,
+): Promise<Response> {
+  const body = await request.json().catch(() => null);
+  if (!body || typeof body !== "object") {
+    return new Response(null, { status: 400 });
+  }
+  const { turnstileToken, ...fields } = body as Record<string, unknown>;
+
+  // 1. Verify Cloudflare Turnstile token. Reject silently on failure.
+  if (typeof turnstileToken !== "string") {
+    return new Response(null, { status: 400 });
+  }
+  const verified = await verifyTurnstile(
+    turnstileToken,
+    env.TURNSTILE_SECRET,
+    request.headers.get("CF-Connecting-IP"),
+  );
+  if (!verified) {
+    return new Response(null, { status: 400 });
+  }
+
+  // 2. Validate with the same Zod schema the client uses.
+  const result = EnquirySchema.safeParse(fields);
+  if (!result.success) {
+    return new Response(null, { status: 400 });
+  }
+  const enquiry = result.data;
+
+  // 3-4. Sheets append + notification email, backgrounded.
+  ctx.waitUntil(recordAndNotify(env, enquiry));
+
+  // 5. Auto-reply to the enquirer — failure here shouldn't fail the request,
+  // since the lead is already captured by step 3-4 above.
+  try {
+    await sendEnquiryAutoReply(env, enquiry);
+  } catch (err) {
+    console.error("Enquiry auto-reply failed", err);
+  }
+
+  // 6. Done — client redirects to /thank-you/proposal.
+  return Response.json({ ok: true });
+}
+
+// §7.3 "POST /api/host-event — same pattern, different fields and sheet tab."
+async function recordAndNotifyHostEvent(env: Env, hostEvent: HostEvent): Promise<void> {
+  try {
+    await appendHostEventRow(env, hostEvent);
+  } catch (err) {
+    console.error("Sheets append failed", err);
+  }
+  try {
+    await sendHostEventNotification(env, hostEvent);
+  } catch (err) {
+    console.error("Host-event notification email failed", err);
+  }
+}
+
+async function handleHostEvent(
+  request: Request,
+  env: Env,
+  ctx: ExecutionContext,
+): Promise<Response> {
+  const body = await request.json().catch(() => null);
+  if (!body || typeof body !== "object") {
+    return new Response(null, { status: 400 });
+  }
+  const { turnstileToken, ...fields } = body as Record<string, unknown>;
+
+  if (typeof turnstileToken !== "string") {
+    return new Response(null, { status: 400 });
+  }
+  const verified = await verifyTurnstile(
+    turnstileToken,
+    env.TURNSTILE_SECRET,
+    request.headers.get("CF-Connecting-IP"),
+  );
+  if (!verified) {
+    return new Response(null, { status: 400 });
+  }
+
+  const result = HostEventSchema.safeParse(fields);
+  if (!result.success) {
+    return new Response(null, { status: 400 });
+  }
+
+  ctx.waitUntil(recordAndNotifyHostEvent(env, result.data));
+
+  return Response.json({ ok: true });
+}
+
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    if (request.method === "POST" && url.pathname === "/api/enquiry") {
+      return handleEnquiry(request, env, ctx);
+    }
+    if (request.method === "POST" && url.pathname === "/api/host-event") {
+      return handleHostEvent(request, env, ctx);
+    }
+    return requestHandler(request);
+  },
+} satisfies ExportedHandler<Env>;

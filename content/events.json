@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "mpower-roller-skating-championship-2025",
+    "name": "1st M-Power Roller Skating Championship",
+    "date": "2025",
+    "venue": "Durg",
+    "city": "Durg",
+    "state": "Chhattisgarh",
+    "sport": "Speed",
+    "role": "organised",
+    "description": "The first open championship delivered by Trueno with strategic partner M-Power: timing, categories, officials and results for skaters from across the partner school network.",
+    "poster": "events-mpower-championship-2025-dsc-5274",
+    "status": "past",
+    "albumSlug": "mpower-championship-2025"
+  },
+  {
+    "slug": "state-championship-2024",
+    "name": "17th Chhattisgarh State Roller Skating Championship",
+    "date": "2024",
+    "venue": "Raipur",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "sport": "Speed",
+    "role": "attended",
+    "description": "Trueno skaters from across the Chhattisgarh centres competed at the state championship, the qualifying event for national selection.",
+    "poster": "events-state-championship-2024-dsc-3999",
+    "status": "past",
+    "albumSlug": "state-championship-2024"
+  }
+]
