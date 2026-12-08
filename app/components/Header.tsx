@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router";
 import { Logo } from "./Logo";
 import { Button } from "./Button";
-import { NAV_ITEMS, PROPOSAL_CTA, CONTACT } from "../lib/nav";
+import { NAV_ITEMS, PROPOSAL_CTA, LOGIN_CTA, CONTACT } from "../lib/nav";
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -33,6 +33,9 @@ export function Header() {
           >
             {CONTACT.phoneDisplay}
           </a>
+          <Button href={LOGIN_CTA.href} variant="secondary" className="whitespace-nowrap">
+            {LOGIN_CTA.label}
+          </Button>
           <Button href={PROPOSAL_CTA.href} className="whitespace-nowrap">
             {PROPOSAL_CTA.label}
           </Button>
@@ -79,6 +82,9 @@ export function Header() {
             ))}
             <Button href={PROPOSAL_CTA.href} onClick={() => setOpen(false)} className="mt-4 self-start">
               {PROPOSAL_CTA.label}
+            </Button>
+            <Button href={LOGIN_CTA.href} variant="secondary" onDark onClick={() => setOpen(false)} className="self-start">
+              {LOGIN_CTA.label}
             </Button>
             <a
               href={CONTACT.whatsappHref}

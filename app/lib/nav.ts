@@ -14,6 +14,9 @@ export const NAV_ITEMS = [
 // routed to a programme from inside the pages.
 export const PROPOSAL_CTA = { label: "Enquire now", href: "/schools#enquiry" } as const;
 
+// Login for the office, coaches and parents. Opens the Trueno Academy app (same tab).
+export const LOGIN_CTA = { label: "Login", href: "https://app.truenosports.com" } as const;
+
 export const SOCIAL_LINKS = [
   { label: "Instagram", href: "https://www.instagram.com/thetruenosports" },
   { label: "Facebook", href: "https://www.facebook.com/trscmmxv/" },
