@@ -78,7 +78,7 @@ export function ContactForm() {
     setSubmitError(null);
 
     try {
-      const response = await fetch("/api/enquiry", {
+      const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...result.data, turnstileToken }),

@@ -1,8 +1,13 @@
 import { createRequestHandler } from "react-router";
-import { EnquirySchema, HostEventSchema, type Enquiry, type HostEvent } from "../app/lib/schemas";
+import { ContactSchema, EnquirySchema, HostEventSchema, type Enquiry, type HostEvent } from "../app/lib/schemas";
 import { verifyTurnstile } from "./turnstile";
 import { appendEnquiryRow, appendHostEventRow } from "./google-sheets";
-import { sendEnquiryNotification, sendEnquiryAutoReply, sendHostEventNotification } from "./email";
+import {
+  sendContactNotification,
+  sendEnquiryAutoReply,
+  sendEnquiryNotification,
+  sendHostEventNotification,
+} from "./email";
 
 const requestHandler = createRequestHandler(
   () => import("virtual:react-router/server-build"),
@@ -118,6 +123,41 @@ async function handleHostEvent(
   return Response.json({ ok: true });
 }
 
+// The short form on /contact. Email is the only place this message goes, so the visitor
+// is told "sent" only after the email was accepted. Otherwise the form points to WhatsApp.
+async function handleContact(request: Request, env: Env): Promise<Response> {
+  const body = await request.json().catch(() => null);
+  if (!body || typeof body !== "object") {
+    return new Response(null, { status: 400 });
+  }
+  const { turnstileToken, ...fields } = body as Record<string, unknown>;
+
+  if (typeof turnstileToken !== "string") {
+    return new Response(null, { status: 400 });
+  }
+  const verified = await verifyTurnstile(
+    turnstileToken,
+    env.TURNSTILE_SECRET,
+    request.headers.get("CF-Connecting-IP"),
+  );
+  if (!verified) {
+    return new Response(null, { status: 400 });
+  }
+
+  const result = ContactSchema.safeParse(fields);
+  if (!result.success) {
+    return new Response(null, { status: 400 });
+  }
+
+  try {
+    await sendContactNotification(env, result.data);
+  } catch (err) {
+    console.error("Contact email failed", err);
+    return new Response(null, { status: 502 });
+  }
+  return Response.json({ ok: true });
+}
+
 // Page protection: no other site may show ours inside its own page, and browsers always use https.
 // Static files get the same headers from public/_headers.
 const PROTECT = {
@@ -141,6 +181,9 @@ export default {
     const url = new URL(request.url);
     if (request.method === "POST" && url.pathname === "/api/enquiry") {
       return handleEnquiry(request, env, ctx);
+    }
+    if (request.method === "POST" && url.pathname === "/api/contact") {
+      return handleContact(request, env);
     }
     if (request.method === "POST" && url.pathname === "/api/host-event") {
       return handleHostEvent(request, env, ctx);
