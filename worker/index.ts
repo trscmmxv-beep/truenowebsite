@@ -118,6 +118,24 @@ async function handleHostEvent(
   return Response.json({ ok: true });
 }
 
+// Page protection: no other site may show ours inside its own page, and browsers always use https.
+// Static files get the same headers from public/_headers.
+const PROTECT = {
+  "X-Frame-Options": "DENY",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Strict-Transport-Security": "max-age=31536000",
+  "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+  "Content-Security-Policy": "frame-ancestors 'none'",
+};
+
+async function page(request: Request): Promise<Response> {
+  const res = await requestHandler(request);
+  const out = new Response(res.body, res);
+  for (const [k, v] of Object.entries(PROTECT)) out.headers.set(k, v);
+  return out;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -127,6 +145,6 @@ export default {
     if (request.method === "POST" && url.pathname === "/api/host-event") {
       return handleHostEvent(request, env, ctx);
     }
-    return requestHandler(request);
+    return page(request);
   },
 } satisfies ExportedHandler<Env>;
