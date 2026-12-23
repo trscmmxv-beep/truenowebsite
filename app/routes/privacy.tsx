@@ -1,8 +1,14 @@
 import type { Route } from "./+types/privacy";
 import { Reveal } from "../components/Reveal";
+import { seo } from "../lib/site";
 
 export function meta({}: Route.MetaArgs) {
-  return [{ title: "Privacy Policy — Trueno Sports" }];
+  return seo({
+    path: "/privacy",
+    title: "Privacy Policy | Trueno Sports",
+    description:
+      "What personal data Trueno Sports collects on this website, why, who can see it, how children's information is protected, and how to have data deleted.",
+  });
 }
 
 export default function Privacy() {
@@ -14,7 +20,7 @@ export default function Privacy() {
             <h1 className="font-display text-h1 font-extrabold text-carbon">
               Privacy Policy
             </h1>
-            <p className="mt-6 text-sm text-ash">Last updated: November 2026.</p>
+            <p className="mt-6 text-sm text-ash">Last updated: December 2026.</p>
 
             <div className="mt-10 space-y-10">
               <div>
@@ -84,10 +90,11 @@ export default function Privacy() {
                   6. Cookies and analytics
                 </h2>
                 <p className="mt-3 text-body text-ash">
-                  This site uses cookies for basic functionality and, once configured, Google
-                  Analytics to understand traffic and usage patterns. You can disable cookies in
-                  your browser settings; some parts of the site may not work as intended if you
-                  do.
+                  This site uses Google Analytics, loaded through Google Tag Manager, to count
+                  visits and to see which pages and contact buttons are used. It sets cookies for
+                  this purpose. Advertising functions are switched off, and we do not send names,
+                  phone numbers or form messages to Google Analytics. You can disable cookies in
+                  your browser settings; the site keeps working without them.
                 </p>
               </div>
 

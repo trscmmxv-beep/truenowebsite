@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { FormEvent, ReactNode } from "react";
 import { ContactSchema, ENQUIRY_STATES } from "../lib/schemas";
+import { track } from "../lib/analytics";
 import { Button } from "./Button";
 import { Turnstile } from "./Turnstile";
 
@@ -88,6 +89,7 @@ export function ContactForm() {
         throw new Error("Submission failed");
       }
 
+      track("generate_lead", { form: "contact" });
       setStatus("sent");
     } catch {
       setStatus("error");

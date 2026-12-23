@@ -2,6 +2,7 @@ import { useState } from "react";
 import type { FormEvent, ReactNode } from "react";
 import { useNavigate } from "react-router";
 import { HostEventSchema, ENQUIRY_STATES } from "../lib/schemas";
+import { track } from "../lib/analytics";
 import { Button } from "./Button";
 import { Turnstile } from "./Turnstile";
 
@@ -95,6 +96,7 @@ export function HostEventForm() {
         throw new Error("Submission failed");
       }
 
+      track("generate_lead", { form: "host_event" });
       navigate("/thank-you/event");
     } catch {
       setStatus("error");

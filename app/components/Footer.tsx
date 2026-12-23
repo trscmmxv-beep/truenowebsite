@@ -1,12 +1,26 @@
 import { Link } from "react-router";
 import { Logo } from "./Logo";
-import { NAV_ITEMS, SOCIAL_LINKS, CONTACT } from "../lib/nav";
+import {
+  NAV_ITEMS,
+  SOCIAL_LINKS,
+  CONTACT,
+  CITY_LINKS,
+  MORE_LINKS,
+  REGION_LINKS,
+  SPORT_LINKS,
+} from "../lib/nav";
+
+const LINK_GROUPS = [
+  { title: "Skating classes in", links: [...CITY_LINKS, ...REGION_LINKS], wide: true },
+  { title: "Sports", links: SPORT_LINKS, wide: false },
+  { title: "More", links: MORE_LINKS, wide: false },
+];
 
 export function Footer() {
   return (
     <footer className="bg-carbon px-6 pt-16 pb-28 text-white md:pb-16">
       <div className="mx-auto max-w-[1200px]">
-        <p className="font-display text-[clamp(2.5rem,8vw,6rem)] font-extrabold leading-[0.9] text-white/10">
+        <p aria-hidden="true" className="font-display text-[clamp(2.5rem,8vw,6rem)] font-extrabold leading-[0.9] text-white/10">
           Born to roll
         </p>
       </div>
@@ -69,7 +83,24 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto mt-12 flex max-w-[1200px] flex-col gap-1 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:justify-between">
+      <div className="mx-auto mt-12 grid max-w-[1200px] gap-8 border-t border-white/10 pt-6 text-sm md:grid-cols-4">
+        {LINK_GROUPS.map((group) => (
+          <nav key={group.title} aria-label={group.title} className={group.wide ? "md:col-span-2" : ""}>
+            <p className="text-white/60">{group.title}</p>
+            <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
+              {group.links.map((link) => (
+                <li key={link.href}>
+                  <Link to={link.href} className="inline-block py-1 text-white/85 hover:text-thunder">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
+      </div>
+
+      <div className="mx-auto mt-10 flex max-w-[1200px] flex-col gap-1 border-t border-white/10 pt-6 text-xs text-white/60 sm:flex-row sm:justify-between">
         <p>
           {CONTACT.legalName} · CIN {CONTACT.cin}
         </p>

@@ -3,6 +3,7 @@ import type { FormEvent, ReactNode } from "react";
 import { useNavigate } from "react-router";
 import { EnquirySchema, INSTITUTION_TYPES, ENQUIRY_STATES } from "../lib/schemas";
 import type { Programme } from "../lib/schemas";
+import { track } from "../lib/analytics";
 import { Button } from "./Button";
 import { Turnstile } from "./Turnstile";
 
@@ -102,6 +103,7 @@ export function EnquiryForm({ programmes }: { programmes: Programme[] }) {
         throw new Error("Submission failed");
       }
 
+      track("generate_lead", { form: "school_proposal" });
       navigate("/thank-you/proposal");
     } catch {
       setStatus("error");

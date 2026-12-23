@@ -1,23 +1,26 @@
 import { useState } from "react";
+import { Link } from "react-router";
 import type { Route } from "./+types/events";
 import { Reveal } from "../components/Reveal";
 import { Picture } from "../components/Picture";
 import { Button } from "../components/Button";
 import { AlbumGrid, AlbumLightbox } from "../components/AlbumGrid";
 import { HostEventForm } from "../components/HostEventForm";
+import { PageTitle } from "../components/PageTitle";
 import { SectionLabel } from "../components/SectionLabel";
 import { getEvents, getGallery } from "../lib/content";
+import { eventSchemas } from "../lib/schema";
+import { seo } from "../lib/site";
 import type { Event, GalleryAlbum } from "../lib/schemas";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Events — Trueno Sports" },
-    {
-      name: "description",
-      content:
-        "Championships Trueno organises, events Trueno skaters compete in, and how to bring a Trueno-run skating event to your school or city.",
-    },
-  ];
+  return seo({
+    path: "/events",
+    title: "Skating Competitions and Event Organiser | Trueno Sports",
+    description:
+      "Roller skating championships that Trueno organises and competes in, with photos. Schools and cities can book a full event: timing, officials, medals.",
+    jsonLd: eventSchemas(getEvents()),
+  });
 }
 
 const SERVICE = [
@@ -106,13 +109,20 @@ export default function Events() {
     <main>
       <section className="bg-carbon px-6 pt-16 pb-12 text-white md:pt-24 md:pb-16">
         <div className="mx-auto max-w-[1200px]">
-          <SectionLabel onDark>Events</SectionLabel>
-          <h1 className="max-w-4xl font-display text-h1 font-extrabold text-white">
+          <PageTitle label="Roller skating competitions and events">
             Race day is the <span className="text-thunder">point.</span>
-          </h1>
+          </PageTitle>
           <p className="mt-6 max-w-2xl text-body text-white/80">
             Training is for Tuesday. Events are why. Trueno organises its own championships and
-            enters its skaters in district, state and national meets through the year.
+            enters its skaters in district, state and national meets through the year. First time?
+            Read{" "}
+            <Link
+              to="/guides/skating-competitions-india"
+              className="font-semibold text-white underline decoration-thunder decoration-2 underline-offset-4 hover:text-thunder"
+            >
+              how to enter a skating competition
+            </Link>
+            .
           </p>
         </div>
       </section>

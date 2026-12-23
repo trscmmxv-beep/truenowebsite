@@ -1,22 +1,23 @@
+import { Link } from "react-router";
 import type { Route } from "./+types/programmes";
 import { Reveal } from "../components/Reveal";
 import { Picture } from "../components/Picture";
 import { Button } from "../components/Button";
+import { PageTitle } from "../components/PageTitle";
 import { SectionLabel } from "../components/SectionLabel";
 import { CTABand } from "../components/CTABand";
 import { getProgrammes } from "../lib/content";
 import { FORMATS } from "../lib/formats";
-import { PROPOSAL_CTA } from "../lib/nav";
+import { PROPOSAL_CTA, SPORT_HREF } from "../lib/nav";
+import { seo } from "../lib/site";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Sports and programmes — Trueno Sports" },
-    {
-      name: "description",
-      content:
-        "Speed, artistic, skateboarding and slalom skating — what each discipline involves, who it suits, and the academy, school, clinic and camp formats Trueno runs.",
-    },
-  ];
+  return seo({
+    path: "/programmes",
+    title: "Skating Coaching: Speed, Artistic, Skateboarding | Trueno",
+    description:
+      "Skating coaching in four sports: speed, artistic, skateboarding and slalom. Levels from beginner to squad, evening batches, clinics and holiday camps.",
+  });
 }
 
 const LEVELS = [
@@ -53,10 +54,9 @@ export default function Programmes() {
     <main>
       <section className="bg-carbon px-6 pt-16 pb-12 text-white md:pt-24 md:pb-16">
         <div className="mx-auto max-w-[1200px]">
-          <SectionLabel onDark>Sports and programmes</SectionLabel>
-          <h1 className="max-w-4xl font-display text-h1 font-extrabold text-white">
+          <PageTitle label="Skating coaching: sports and programmes">
             Pick a <span className="text-thunder">lane.</span>
-          </h1>
+          </PageTitle>
           <p className="mt-6 max-w-2xl text-body text-white/80">
             Four disciplines, one coaching standard. Every skater starts with the same basics —
             balance, stopping, falling safely — then follows the sport that suits them. Below each
@@ -95,7 +95,7 @@ export default function Programmes() {
                 <div className={`relative aspect-[4/5] overflow-hidden bg-carbon ${flip ? "lg:order-2" : ""}`}>
                   <Picture
                     image={programme.image}
-                    alt={`${programme.name} skating`}
+                    alt={programme.slug === "skateboarding" ? "Skateboarding" : `${programme.name} skating`}
                     sizes="(min-width: 1024px) 50vw, 100vw"
                     className="h-full w-full object-cover"
                   />
@@ -164,6 +164,9 @@ export default function Programmes() {
                     <Button href={PROPOSAL_CTA.href} variant="secondary">
                       Bring it to my school
                     </Button>
+                    <Button href={SPORT_HREF[programme.slug]} variant="ghost" className="sm:ml-3">
+                      {programme.slug === "skateboarding" ? "Skateboarding classes" : `${programme.name} skating classes`}
+                    </Button>
                   </div>
                 </div>
               </div>
@@ -182,7 +185,14 @@ export default function Programmes() {
             </h2>
             <p className="mt-5 max-w-2xl text-body text-white/75">
               Same ladder in every discipline. Ages are a guide, not a gate — a coach decides
-              readiness on the floor.
+              readiness on the floor. New to skates? Read what happens in{" "}
+              <Link
+                to="/programmes/learn-to-skate"
+                className="font-semibold text-white underline decoration-thunder decoration-2 underline-offset-4 hover:text-thunder"
+              >
+                the beginners' class
+              </Link>
+              .
             </p>
             <div className="mt-12 grid gap-8 md:grid-cols-4">
               {LEVELS.map((level, index) => (

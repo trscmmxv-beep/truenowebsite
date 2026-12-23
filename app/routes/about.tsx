@@ -1,20 +1,32 @@
 import type { Route } from "./+types/about";
 import { Reveal } from "../components/Reveal";
 import { Picture } from "../components/Picture";
+import { PageTitle } from "../components/PageTitle";
 import { SectionLabel } from "../components/SectionLabel";
 import { CTABand } from "../components/CTABand";
 import { getActiveCentres } from "../lib/content";
 import { PROPOSAL_CTA, CONTACT } from "../lib/nav";
+import { personSchema } from "../lib/schema";
+import { seo } from "../lib/site";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "About — Trueno Sports" },
-    {
-      name: "description",
-      content:
-        "Trueno Sports Management: a roller sports company from Durg, Chhattisgarh, coaching speed, artistic, skateboarding and slalom since 2015.",
-    },
-  ];
+  return seo({
+    path: "/about",
+    title: "About Trueno Sports | Skating Coaches from Durg Since 2015",
+    description:
+      "Trueno Sports Management from Durg, Chhattisgarh: founder and coach Anurag Bhandari, the coaching team, our story since 2015, and the company details.",
+    jsonLd: [
+      personSchema(
+        {
+          name: LEADERSHIP[0].name,
+          role: LEADERSHIP[0].role,
+          image: "/images/coaches-anurag-bhandari-800.jpg",
+          knowsAbout: ["Speed skating", "Roller skating coaching", "Technical officiating in speed skating"],
+        },
+        "anurag-bhandari",
+      ),
+    ],
+  });
 }
 
 const VALUES = [
@@ -74,10 +86,9 @@ export default function About() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-carbon via-carbon/60 to-carbon/10" />
         <div className="relative z-10 mx-auto w-full max-w-[1200px] px-6 pb-16 pt-32 md:pb-24">
-          <SectionLabel onDark>About</SectionLabel>
-          <h1 className="max-w-4xl font-display text-h1 font-extrabold text-white">
+          <PageTitle label="About Trueno Sports, Durg">
             Trueno means <span className="text-thunder">thunder.</span>
-          </h1>
+          </PageTitle>
           <p className="mt-6 max-w-2xl text-body text-white/85">
             A roller sports company from Durg, Chhattisgarh. We build skating programmes in
             schools, run open academies, deliver camps and clinics, and organise championships —
@@ -160,7 +171,11 @@ export default function About() {
             <h2 className="font-display text-h2 font-extrabold text-carbon">Run by people who raced</h2>
             <div className="mt-10 grid gap-6">
               {LEADERSHIP.map((person) => (
-                <div key={person.name} className="flex flex-col gap-6 border border-line bg-white p-6 sm:flex-row">
+                <div
+                  key={person.name}
+                  id={person.name.toLowerCase().replace(/ /g, "-")}
+                  className="flex scroll-mt-24 flex-col gap-6 border border-line bg-white p-6 sm:flex-row"
+                >
                   <div className="relative h-72 w-full shrink-0 overflow-hidden bg-carbon sm:h-56 sm:w-56">
                     <Picture
                       image={person.image}

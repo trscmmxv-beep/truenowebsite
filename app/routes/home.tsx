@@ -9,18 +9,19 @@ import { Picture } from "../components/Picture";
 import { Reveal } from "../components/Reveal";
 import { SportCard } from "../components/SportCard";
 import { getActiveCentres, getProgrammes, getEvents, getStateCounts, STATE_ORDER } from "../lib/content";
-import { PROPOSAL_CTA } from "../lib/nav";
-import mpowerLogo from "../assets/logos/mpower-logo.png";
+import { cityHref, PROPOSAL_CTA } from "../lib/nav";
+import { organizationSchema, websiteSchema } from "../lib/schema";
+import { seo } from "../lib/site";
+import mpowerLogo from "../assets/logos/mpower-logo-168.webp";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Trueno Sports — Roller sports coaching across Central India" },
-    {
-      name: "description",
-      content:
-        "Speed, artistic, skateboarding and slalom skating coached in schools and open academies across Chhattisgarh, Madhya Pradesh, Maharashtra and Odisha. Since 2015.",
-    },
-  ];
+  return seo({
+    path: "/",
+    title: "Roller Skating Academy in Chhattisgarh | Trueno Sports",
+    description:
+      "Roller skating classes at 14 centres in Chhattisgarh, Madhya Pradesh, Maharashtra and Odisha: speed, artistic, skateboarding. Weekday evenings, from age 4.",
+    jsonLd: [organizationSchema([...STATE_ORDER]), websiteSchema],
+  });
 }
 
 const LADDER = ["Learn to skate", "School & club meets", "District", "State", "National"];
@@ -76,10 +77,11 @@ export default function Home() {
       <Hero
         eyebrow="Born to roll"
         kicker="चलो खेलें"
+        label="Roller skating academy in Chhattisgarh and Central India"
         heading="Four sports. One standard."
         body="Speed, artistic, skateboarding and slalom skating — coached in schools and open academies across Central India. Helmet first, skills in order, a start line at the end of it. Since 2015."
         primaryCta={{ label: "Partner with Trueno", href: PROPOSAL_CTA.href }}
-        secondaryCta={{ label: "Find your sport", href: "/programmes" }}
+        secondaryCta={{ label: "Find a class near you", href: "/centres" }}
         image="ph-hero"
         imageAlt="A pack of skaters in helmets pushing off the start line of a race"
       />
@@ -253,11 +255,16 @@ export default function Home() {
                       {String(count).padStart(2, "0")}
                     </p>
                     <h3 className="mt-2 font-display text-2xl font-bold text-white">{state}</h3>
-                    <ul className="mt-4 space-y-1.5 text-sm text-white/75">
+                    <ul className="mt-4 text-sm text-white/75">
                       {inState.map((centre) => (
                         <li key={centre.id}>
-                          {centre.name}
-                          <span className="text-white/45"> · {centre.city}</span>
+                          <Link
+                            to={cityHref(centre.city)}
+                            className="inline-block py-[3px] underline-offset-4 hover:text-thunder hover:underline"
+                          >
+                            {centre.name}
+                            <span className="text-white/60"> · {centre.city}</span>
+                          </Link>
                         </li>
                       ))}
                     </ul>
@@ -267,9 +274,14 @@ export default function Home() {
             </div>
 
             <div className="mt-12">
-              <Button href="/centres" onDark variant="secondary">
-                All centres and timings
-              </Button>
+              <div className="flex flex-wrap items-center gap-x-8 gap-y-3">
+                <Button href="/centres" onDark variant="secondary">
+                  All centres and timings
+                </Button>
+                <Button href="/skating-classes/chhattisgarh" onDark variant="ghost">
+                  Chhattisgarh by district
+                </Button>
+              </div>
             </div>
           </div>
         </section>
@@ -379,7 +391,7 @@ export default function Home() {
             </div>
 
             <div className="mt-16 flex flex-col items-start gap-6 border border-line bg-mist p-8 sm:flex-row sm:items-center">
-              <img src={mpowerLogo} alt="M-Power" className="h-14 w-auto shrink-0 object-contain" />
+              <img src={mpowerLogo} alt="M-Power" width={224} height={168} loading="lazy" className="h-14 w-auto shrink-0 object-contain" />
               <div>
                 <p className="font-display text-sm font-bold uppercase tracking-[0.14em] text-red">
                   Strategic partner

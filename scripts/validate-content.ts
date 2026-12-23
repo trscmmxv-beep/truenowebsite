@@ -1,6 +1,7 @@
 // Runs before every build — fails with a non-zero exit if any file in
 // content/ violates its schema, or if any content references an image key
-// that exists in neither content/images.json nor content/placeholders.json.
+// that exists in neither content/images.json nor content/placeholders.json,
+// or if a text links to a page of ours that does not exist.
 import fs from "node:fs";
 import path from "node:path";
 import { ZodError } from "zod";
@@ -12,6 +13,8 @@ import {
   getPlaceholders,
   hasImage,
 } from "../app/lib/content";
+import { CITY_LINKS, cityHref, MORE_LINKS, NAV_ITEMS, REGION_LINKS, SPORT_HREF, SPORT_LINKS } from "../app/lib/nav";
+import { getCityPages, getDivisions, getGuides, getSitemapEntries, getSportPages } from "../app/lib/pages.server";
 
 const loaders: Record<string, () => unknown> = {
   "centres.json": getCentres,
@@ -19,6 +22,10 @@ const loaders: Record<string, () => unknown> = {
   "events.json": getEvents,
   "gallery.json": getGallery,
   "placeholders.json": getPlaceholders,
+  "cities.json": getCityPages,
+  "sports.json": getSportPages,
+  "guides.json": getGuides,
+  "districts.json": getDivisions,
 };
 
 let failed = false;
@@ -71,6 +78,61 @@ if (!failed) {
     failed = true;
     console.error("Image keys not found in content/images.json or content/placeholders.json:");
     for (const line of missing) console.error(`  ${line}`);
+  }
+}
+
+// Pages and links: every link must lead to a page, and every centre's city must have one.
+if (!failed) {
+  const problems: string[] = [];
+  const pages = new Set(getSitemapEntries().map((entry) => entry.path));
+  const checkLink = (where: string, href: string) => {
+    const target = href.replace(/[#?].*$/, "") || "/";
+    if (!pages.has(target)) problems.push(`${where} → ${href} is not a page`);
+  };
+
+  for (const link of [...CITY_LINKS, ...REGION_LINKS, ...SPORT_LINKS, ...MORE_LINKS, ...NAV_ITEMS]) checkLink("nav.ts", link.href);
+  for (const href of Object.values(SPORT_HREF)) checkLink("nav.ts SPORT_HREF", href);
+  for (const programme of getProgrammes()) {
+    if (!SPORT_HREF[programme.slug]) problems.push(`nav.ts SPORT_HREF has no entry for "${programme.slug}"`);
+  }
+
+  const activeCities = new Set(getCentres().filter((c) => c.active).map((c) => c.city));
+  const cityPages = getCityPages();
+  for (const city of activeCities) checkLink(`centres.json city ${city}`, cityHref(city));
+  for (const page of cityPages) {
+    if (!activeCities.has(page.city)) problems.push(`cities.json ${page.slug}: no active centre in ${page.city}`);
+    for (const slug of page.nearby) checkLink(`cities.json ${page.slug} nearby`, cityHref(slug));
+  }
+  for (const division of getDivisions()) {
+    for (const district of division.districts) {
+      for (const slug of [...(district.cities ?? []), ...(district.next ?? [])]) checkLink(`districts.json ${district.name}`, cityHref(slug));
+    }
+  }
+
+  const texts = { "cities.json": cityPages, "sports.json": getSportPages(), "guides.json": getGuides() };
+  const titles = new Map<string, string>();
+  for (const [file, entries] of Object.entries(texts)) {
+    for (const entry of entries) {
+      const where = `${file} ${entry.slug}`;
+      for (const match of JSON.stringify(entry).matchAll(/\]\((\/[^)]*)\)/g)) checkLink(where, match[1]);
+      for (const field of [entry.title, entry.description]) {
+        if (titles.has(field)) problems.push(`${where} has the same title or description as ${titles.get(field)}`);
+        titles.set(field, where);
+      }
+    }
+  }
+  for (const guide of getGuides()) for (const link of guide.related) checkLink(`guides.json ${guide.slug}`, link.href);
+  for (const sport of getSportPages()) {
+    if (!hasImage(sport.image)) problems.push(`sports.json ${sport.slug} → ${sport.image}`);
+    if (sport.programme && !getProgrammes().some((p) => p.slug === sport.programme)) {
+      problems.push(`sports.json ${sport.slug}: no programme "${sport.programme}"`);
+    }
+  }
+
+  if (problems.length > 0) {
+    failed = true;
+    console.error("Pages and links:");
+    for (const line of problems) console.error(`  ${line}`);
   }
 }
 

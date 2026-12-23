@@ -1,9 +1,15 @@
 import type { Route } from "./+types/thank-you-event";
 import { Button } from "../components/Button";
 import { SectionLabel } from "../components/SectionLabel";
+import { seo } from "../lib/site";
 
 export function meta({}: Route.MetaArgs) {
-  return [{ title: "Thank you — Trueno Sports" }];
+  return seo({
+    path: "/thank-you/event",
+    title: "Thank you | Trueno Sports",
+    description: "We have received your message and will be in touch.",
+    index: false,
+  });
 }
 
 export default function ThankYouEvent() {

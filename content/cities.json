@@ -1,0 +1,424 @@
+[
+  {
+    "slug": "durg",
+    "city": "Durg",
+    "state": "Chhattisgarh",
+    "title": "Skating Classes in Durg: Centres & Timings | Trueno Sports",
+    "description": "Roller skating in Durg at Khalsa Public School and Ideal International School, Monday to Friday, 6:00–7:30 pm. Open to children from other schools.",
+    "label": "Skating classes in Durg",
+    "headline": "Where Trueno {started.}",
+    "intro": "Trueno began as a skating club in Durg in 2015, and our office is still here in Santrabadi. Today children train at two schools in the city, Monday to Friday, 6:00 to 7:30 pm. Your child does not have to study at either of them.",
+    "updated": "2026-12-23",
+    "nearby": ["bhilai", "rajnandgaon", "raipur"],
+    "sections": [
+      {
+        "heading": "Two schools, one evening slot",
+        "blocks": [
+          { "type": "p", "text": "Khalsa Public School has been a Trueno centre since 2017. Ideal International School trains on the same days at the same time, so choose the one with the shorter trip home." },
+          { "type": "p", "text": "Both centres teach speed skating. A beginner does not race on the first day. The first weeks are about gear that fits, falling safely, balance and a controlled stop. [See what happens in the first level](/programmes/learn-to-skate)." }
+        ]
+      },
+      {
+        "heading": "A championship in our own city",
+        "blocks": [
+          { "type": "p", "text": "The first M-Power Roller Skating Championship was held in Durg in 2025. Trueno ran the timing, the categories, the officials and the results. Children from Durg could stand on a start line without leaving the city." },
+          { "type": "p", "text": "The photos are in our [event gallery](/gallery#events). If your child wants to race one day, our guide explains [how competitions in India work](/guides/skating-competitions-india)." }
+        ]
+      },
+      {
+        "heading": "Need an earlier or a later batch?",
+        "blocks": [
+          { "type": "p", "text": "Look at [Bhilai](/skating-classes/bhilai), right next door. IIT Bhilai trains from 4:30 to 5:30 pm and NSPCL Township from 6:30 to 7:30 pm." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Can my child join without studying at Khalsa or Ideal?", "answer": "Yes. Both centres take students of the school and skaters from outside." },
+      { "question": "From what age can a child start in Durg?", "answer": "Learn to Skate, our first level, is for age 4 and up. The coach looks at balance and size before choosing a group." },
+      { "question": "Is the class held at the Trueno office?", "answer": "No. The office is at House No. 176, Gayatri Mandir, Ward No. 25, Santrabadi. Skating happens on the two school campuses." }
+    ]
+  },
+  {
+    "slug": "bhilai",
+    "city": "Bhilai",
+    "state": "Chhattisgarh",
+    "title": "Skating Classes in Bhilai: Centres & Timings | Trueno Sports",
+    "description": "Two skating batches in Bhilai, Monday to Friday: IIT Bhilai 4:30–5:30 pm and NSPCL Township 6:30–7:30 pm. Both are open to skaters from outside.",
+    "label": "Skating classes in Bhilai",
+    "headline": "Two campuses. {Two timings.}",
+    "intro": "Bhilai has an early batch and a late one. Skaters train at IIT Bhilai from 4:30 to 5:30 pm and at NSPCL Township from 6:30 to 7:30 pm, Monday to Friday. You do not need to live or study on either campus.",
+    "updated": "2026-12-23",
+    "nearby": ["durg", "raipur", "rajnandgaon"],
+    "sections": [
+      {
+        "heading": "Which batch suits your evening?",
+        "blocks": [
+          { "type": "list", "items": ["4:30 pm, IIT Bhilai: good for younger children who eat and sleep early, and for anyone who wants the rest of the evening free.", "6:30 pm, NSPCL Township: good when school, tuition or office run late."] },
+          { "type": "p", "text": "The coaching is the same at both: speed skating, beginners included." }
+        ]
+      },
+      {
+        "heading": "Coming from outside the campus",
+        "blocks": [
+          { "type": "p", "text": "IIT Bhilai is an institute and NSPCL is a residential township, so your first visit needs a little planning. Send us a WhatsApp message before you come, and we tell you where to go and whom to ask for." }
+        ]
+      },
+      {
+        "heading": "Neither time works?",
+        "blocks": [
+          { "type": "p", "text": "The two centres in [Durg](/skating-classes/durg) train from 6:00 to 7:30 pm. That is ninety minutes in place of sixty." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Is the IIT Bhilai batch only for IIT students?", "answer": "No. It is open to people on the campus and to skaters from outside." },
+      { "question": "Can adults learn too?", "answer": "Our batches are open to any skater. Tell us your age and what you can already do, and we suggest the batch that fits." },
+      { "question": "Should I buy skates before the first class?", "answer": "Please wait. The right size and type depend on the child, so ask the coach first. Our guide on [tenacity, quad and inline skates](/guides/quad-inline-tenacity-skates) explains the difference." }
+    ]
+  },
+  {
+    "slug": "raipur",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "title": "Skating & Skateboarding Classes in Raipur | Trueno Sports",
+    "description": "Speed skating, artistic skating and skateboarding in Raipur at Riverdale World School, speed at Krishna Public School Sarona. Mon–Fri, 5:30–6:30 pm.",
+    "label": "Skating and skateboarding classes in Raipur",
+    "headline": "Three sports {in the capital.}",
+    "intro": "Raipur is the one city where Trueno teaches three sports at a single centre: speed skating, artistic skating and skateboarding, all at Riverdale World School. Krishna Public School in Sarona runs speed skating. Both train Monday to Friday, 5:30 to 6:30 pm.",
+    "updated": "2026-12-23",
+    "nearby": ["mahasamund", "dhamtari", "bhilai"],
+    "sections": [
+      {
+        "heading": "Riverdale World School: speed, artistic, skateboarding",
+        "blocks": [
+          { "type": "p", "text": "This is the centre for a child who has not decided yet. Every skater begins with the same basics and then follows the sport that suits them." },
+          { "type": "list", "items": ["[Speed skating](/programmes/speed-skating): starts, corners, pack skating and timed laps.", "[Artistic skating](/programmes/artistic-skating), from age 5: edges, spins, jumps and a routine to music.", "[Skateboarding](/programmes/skateboarding), from age 6: stance, stopping, safe falls, then tricks."] },
+          { "type": "p", "text": "Artistic skating and skateboarding have a weekly batch only here. In our other cities they come as clinics or camps." }
+        ]
+      },
+      {
+        "heading": "Krishna Public School, Sarona: speed skating",
+        "blocks": [
+          { "type": "p", "text": "The Sarona centre saves families on that side of the city a drive through evening traffic. It teaches speed skating from the first level up." }
+        ]
+      },
+      {
+        "heading": "Raipur and the state championship",
+        "blocks": [
+          { "type": "p", "text": "The 17th Chhattisgarh State Roller Skating Championship took place in Raipur in 2024, with Trueno skaters from several of our centres on the start line. It is the event that decides who goes on to national selection. You can see it in the [gallery](/gallery#events)." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Where can my child learn skateboarding in Raipur?", "answer": "At Riverdale World School, Monday to Friday, 5:30 to 6:30 pm. We take children from age 6." },
+      { "question": "Is there artistic skating in Raipur?", "answer": "Yes, at Riverdale World School, from age 5." },
+      { "question": "Which centre should a beginner choose?", "answer": "The nearer one. Both teach beginners on the same days at the same time. Choose Riverdale if your child already wants artistic skating or skateboarding." },
+      { "question": "Does my child have to be a student of the school?", "answer": "No. Both Raipur centres take skaters from other schools." }
+    ]
+  },
+  {
+    "slug": "rajnandgaon",
+    "city": "Rajnandgaon",
+    "state": "Chhattisgarh",
+    "title": "Skating Classes in Rajnandgaon, 6 to 7:30 pm | Trueno Sports",
+    "description": "Speed roller skating in Rajnandgaon at Neeraj Public School, Monday to Friday, 6:00–7:30 pm. Ninety minutes a day, beginners and outside children welcome.",
+    "label": "Skating classes in Rajnandgaon",
+    "headline": "Ninety minutes. {Five evenings.}",
+    "intro": "Skaters in Rajnandgaon train at Neeraj Public School, Monday to Friday, 6:00 to 7:30 pm. The sport is speed skating, from the first push to race training, and children from other schools can join.",
+    "updated": "2026-12-23",
+    "nearby": ["durg", "bhilai", "gondia"],
+    "sections": [
+      {
+        "heading": "What the longer session gives",
+        "blocks": [
+          { "type": "p", "text": "Most of our centres train for an hour. Rajnandgaon has ninety minutes. There is time to warm up, work on one skill without rushing and still skate laps before going home." },
+          { "type": "p", "text": "Beginners and faster skaters work at their own level. A child moves up after a skill test, and the first level takes about three to four months." }
+        ]
+      },
+      {
+        "heading": "A camp on the same court",
+        "blocks": [
+          { "type": "p", "text": "We have also run a skating camp at Neeraj Public School. Seven pictures from it are in the [camp gallery](/gallery#camps). The dates of new camps are announced a month ahead on Instagram and WhatsApp." }
+        ]
+      },
+      {
+        "heading": "If you live outside the city",
+        "blocks": [
+          { "type": "p", "text": "Rajnandgaon is the closest Trueno centre for families from Khairagarh and from Mohla-Manpur-Ambagarh Chowki. A school in those districts can also start its own batch. It needs a flat court and thirty skaters. [Schools can ask for a proposal here](/schools#enquiry)." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Is the class only for Neeraj Public School students?", "answer": "No. Students of the school and children from outside train together." },
+      { "question": "How long until my child can skate alone?", "answer": "Plan for three to four months. At the end of the first level a child can move and stop without help." },
+      { "question": "Do you teach skateboarding in Rajnandgaon?", "answer": "Not as a weekly batch. The nearest one is in [Raipur](/skating-classes/raipur)." }
+    ]
+  },
+  {
+    "slug": "mahasamund",
+    "city": "Mahasamund",
+    "state": "Chhattisgarh",
+    "title": "Skating Classes in Mahasamund: Place & Time | Trueno Sports",
+    "description": "Roller skating in Mahasamund at Riverdale World School, Monday to Friday, 5:30–6:30 pm. Speed skating for beginners and racers, open to all schools.",
+    "label": "Skating classes in Mahasamund",
+    "headline": "One hour, {every weekday.}",
+    "intro": "Riverdale World School is our training ground in Mahasamund. Skaters meet there Monday to Friday, 5:30 to 6:30 pm. We teach speed skating, start beginners from the basics and take children from every school in town.",
+    "updated": "2026-12-23",
+    "nearby": ["raipur", "dhamtari"],
+    "sections": [
+      {
+        "heading": "What the school says about us",
+        "blocks": [
+          { "type": "quote", "text": "Trueno has created more interest and awareness in children towards roller sports. Their programmes have built self-discipline, health awareness and sporting spirit among the children.", "by": "Riverdale World School, Mahasamund" }
+        ]
+      },
+      {
+        "heading": "Why an hour a day is worth it",
+        "blocks": [
+          { "type": "p", "text": "The World Health Organization advises that children from 5 to 17 move for at least sixty minutes a day, with some effort. An evening on skates covers a good part of that, and legs, balance and stamina all get work. Our guide lists [what skating does for a child, and what it does not](/guides/benefits-of-roller-skating-for-children)." }
+        ]
+      },
+      {
+        "heading": "The same school name in two more cities",
+        "blocks": [
+          { "type": "p", "text": "Riverdale World School also hosts Trueno in [Raipur](/skating-classes/raipur) and in [Gondia](/skating-classes/gondia). For artistic skating or skateboarding, go to the Raipur campus. It has a weekly batch for both." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "What should my child wear to class?", "answer": "Sports clothes and socks that cover the ankle. Helmet, knee pads, elbow pads and wrist guards are compulsory in every session." },
+      { "question": "Can a child from another school join in Mahasamund?", "answer": "Yes. The batch is open to outside skaters." },
+      { "question": "Which sports are taught here?", "answer": "Speed skating. Artistic skating and skateboarding are in Raipur." }
+    ]
+  },
+  {
+    "slug": "kanker",
+    "city": "Kanker",
+    "state": "Chhattisgarh",
+    "title": "Skating Classes in Kanker, Bastar Division | Trueno Sports",
+    "description": "Roller skating in Kanker at JP International School, Monday to Friday, 5:30–6:30 pm. Trueno's centre in Bastar division, open to children from any school.",
+    "label": "Skating classes in Kanker",
+    "headline": "Bastar's {start line.}",
+    "intro": "Kanker has the only Trueno centre in Bastar division. Skaters train at JP International School, Monday to Friday, 5:30 to 6:30 pm. The sport is speed skating, and a child from any school can join.",
+    "updated": "2026-12-23",
+    "nearby": ["dhamtari", "durg", "raipur"],
+    "sections": [
+      {
+        "heading": "The same ladder as in the big cities",
+        "blocks": [
+          { "type": "p", "text": "A skater from Kanker climbs the same steps as a skater from Raipur: school and club meets, then district, state and national events. The federation decides on selection, and it looks at results. Our part is to get a skater ready and entered in time." }
+        ]
+      },
+      {
+        "heading": "From Kondagaon, Narayanpur or Jagdalpur",
+        "blocks": [
+          { "type": "p", "text": "Kondagaon and Narayanpur are the next districts, but the road is long for an evening class, and Jagdalpur is further still. We have no centre there yet." },
+          { "type": "p", "text": "A school can change that. A batch needs one flat court, one evening slot and thirty skaters. We bring the coach and the plan. [Ask for a proposal for your school](/schools#enquiry)." }
+        ]
+      },
+      {
+        "heading": "A child's first weeks",
+        "blocks": [
+          { "type": "p", "text": "First the gear is fitted. Then come falling safely, standing up, balance, pushing and gliding. Speed is the last thing we add. A skater who cannot stop does not go faster." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Does Trueno have skating classes in Jagdalpur?", "answer": "Not yet. Kanker is our only centre in Bastar division. A school in Jagdalpur can invite us." },
+      { "question": "Is the Kanker batch open to children from other schools?", "answer": "Yes, to students of JP International School and to outside skaters." },
+      { "question": "What age is right to begin?", "answer": "About four and up. Our guide on [the right age to start skating](/guides/best-age-to-start-skating) shows what to expect at each age." }
+    ]
+  },
+  {
+    "slug": "dhamtari",
+    "city": "Dhamtari",
+    "state": "Chhattisgarh",
+    "title": "Skating Classes in Dhamtari: 5 to 6 pm Batch | Trueno Sports",
+    "description": "Speed roller skating in Dhamtari at Millennium School, Monday to Friday, 5:00–6:00 pm. Early batch, holiday camps, open to children from every school.",
+    "label": "Skating classes in Dhamtari",
+    "headline": "Finished by {six o'clock.}",
+    "intro": "Dhamtari trains early. The batch at Millennium School runs Monday to Friday, 5:00 to 6:00 pm, so a child can skate, get home and still have the evening for homework. We teach speed skating, and children from every school can come.",
+    "updated": "2026-12-23",
+    "nearby": ["raipur", "kanker", "durg"],
+    "sections": [
+      {
+        "heading": "Camps in the holidays",
+        "blocks": [
+          { "type": "p", "text": "Millennium School has hosted a Trueno skating camp as well. Five pictures are in the [camp gallery](/gallery#camps)." },
+          { "type": "p", "text": "A holiday camp lasts one to two weeks. The sessions are longer than a normal class, there is more repetition, and the last day ends with a fun competition. It is a quick way to move up a level, and an easy way to find out whether a child likes skating at all." }
+        ]
+      },
+      {
+        "heading": "On the road between Raipur and Kanker",
+        "blocks": [
+          { "type": "p", "text": "Dhamtari sits between two other Trueno cities, [Raipur](/skating-classes/raipur) to the north and [Kanker](/skating-classes/kanker) to the south. It is also a sensible choice for families from the neighbouring districts of Balod and Gariaband, where we have no centre yet." }
+        ]
+      },
+      {
+        "heading": "What your child needs on the first day",
+        "blocks": [
+          { "type": "p", "text": "Sports clothes, long socks, water and a message from you beforehand with the child's age and shoe size. Please ask the coach before you buy skates." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "When does the Dhamtari class finish?", "answer": "At 6:00 pm, Monday to Friday." },
+      { "question": "Can we join only for a camp?", "answer": "Yes. Camps are open to everyone from age 4. Dates come out a month ahead on Instagram and WhatsApp." },
+      { "question": "Is it only for Millennium School students?", "answer": "No. The batch takes students of the school and children from outside." }
+    ]
+  },
+  {
+    "slug": "balaghat",
+    "city": "Balaghat",
+    "state": "Madhya Pradesh",
+    "title": "Skating Classes in Balaghat, Madhya Pradesh | Trueno Sports",
+    "description": "Roller skating in Balaghat at Satpuda Valley Public School, Monday to Friday, 5:30–6:30 pm. Speed skating coaching for beginners and young racers.",
+    "label": "Skating classes in Balaghat",
+    "headline": "Balaghat {on wheels.}",
+    "intro": "In Balaghat we train at Satpuda Valley Public School, Monday to Friday, 5:30 to 6:30 pm. It is one of our two centres in Madhya Pradesh, and children who study elsewhere are welcome.",
+    "updated": "2026-12-23",
+    "nearby": ["gondia", "chhindwara"],
+    "sections": [
+      {
+        "heading": "What we teach in Balaghat",
+        "blocks": [
+          { "type": "p", "text": "The sport is speed skating. Once the basics are safe, the training turns to a low stance, the double push, starts, corners and crossovers. Later come skating in a pack and timed laps." },
+          { "type": "p", "text": "Not every child wants to race, and nobody has to. Many simply want to skate well. The [first level](/programmes/learn-to-skate) is the same for both." }
+        ]
+      },
+      {
+        "heading": "A written plan and a real test",
+        "blocks": [
+          { "type": "p", "text": "Each batch follows a written plan with skill tests. A child moves up when the coach has seen the skill, whatever the age. So you always know which step comes next." }
+        ]
+      },
+      {
+        "heading": "Close to the Maharashtra border",
+        "blocks": [
+          { "type": "p", "text": "The nearest other Trueno centre is in [Gondia](/skating-classes/gondia), across the state border. It trains an hour later, from 6:30 to 7:30 pm. Our second centre in Madhya Pradesh is in [Chhindwara](/skating-classes/chhindwara)." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Is there a skating class for beginners in Balaghat?", "answer": "Yes. The first level is made for children who have never stood on skates. It is for age 4 and up." },
+      { "question": "Where exactly is the class?", "answer": "On the campus of Satpuda Valley Public School. Message us before your first visit and we tell you where on the campus to come." },
+      { "question": "How do I ask about the fee?", "answer": "Send your child's age on WhatsApp. Fees are paid monthly or yearly in our app." }
+    ]
+  },
+  {
+    "slug": "chhindwara",
+    "city": "Chhindwara",
+    "state": "Madhya Pradesh",
+    "title": "Skating Classes in Chhindwara: 6 pm at DPS | Trueno Sports",
+    "description": "Speed roller skating in Chhindwara at Delhi Public School, Monday to Friday, 6:00–7:00 pm. For DPS students and children from other schools, from age 4.",
+    "label": "Skating classes in Chhindwara",
+    "headline": "Six to seven, {Monday to Friday.}",
+    "intro": "Delhi Public School is our training ground in Chhindwara. The speed skating batch meets Monday to Friday from 6:00 to 7:00 pm. It is open to DPS students and to children from outside.",
+    "updated": "2026-12-23",
+    "nearby": ["balaghat", "gondia"],
+    "sections": [
+      {
+        "heading": "Three stages, no hurry",
+        "blocks": [
+          { "type": "steps", "items": [
+            { "title": "Learn to skate", "body": "From age 4, about three to four months. Ends when the child can move and stop without help." },
+            { "title": "Intermediate", "body": "From about age 6, six to twelve months. Longer strides, crossovers and turns, and a first entry at a school or club meet." },
+            { "title": "Advanced", "body": "From about age 8. Race technique, fitness, and district and state events." }
+          ] },
+          { "type": "p", "text": "The ages are a guide. The coach decides when a child is ready." }
+        ]
+      },
+      {
+        "heading": "When a child wants to race",
+        "blocks": [
+          { "type": "p", "text": "Races are held on inline and on quad skates, in separate groups by age. Before you spend money on racing skates, read [how competitions work](/guides/skating-competitions-india) and talk to the coach." }
+        ]
+      },
+      {
+        "heading": "Other schools in Chhindwara",
+        "blocks": [
+          { "type": "p", "text": "Principals who want skating on their own campus can have a separate programme, inside the timetable or after school. We bring the coach, the lesson plan and the safety rules. [How it works for schools](/schools)." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Is the class only for DPS students?", "answer": "No. Children from other schools can join the evening batch." },
+      { "question": "Is roller skating safe for a small child?", "answer": "Falls belong to learning, so we teach falling first. Helmet, knee pads, elbow pads and wrist guards are compulsory, and we check the ground before a programme starts." },
+      { "question": "Where else does Trueno teach in Madhya Pradesh?", "answer": "In [Balaghat](/skating-classes/balaghat), at Satpuda Valley Public School." }
+    ]
+  },
+  {
+    "slug": "gondia",
+    "city": "Gondia",
+    "state": "Maharashtra",
+    "title": "Skating Classes in Gondia, Maharashtra | Trueno Sports",
+    "description": "Roller skating in Gondia at Riverdale World School, Monday to Friday, 6:30–7:30 pm. A late batch after school and tuition, open to children from any school.",
+    "label": "Skating classes in Gondia",
+    "headline": "The late batch: {6:30 pm.}",
+    "intro": "Gondia is our centre in Maharashtra. Skaters train at Riverdale World School, Monday to Friday, 6:30 to 7:30 pm, when school and tuition are over. We teach speed skating, and beginners are welcome.",
+    "updated": "2026-12-23",
+    "nearby": ["balaghat", "rajnandgaon"],
+    "sections": [
+      {
+        "heading": "Why the late hour helps",
+        "blocks": [
+          { "type": "p", "text": "From April to June an outdoor court in Vidarbha is hot in the afternoon. By 6:30 pm the sun is low and training is easier to bear. Working parents also have time to bring a child and to watch." }
+        ]
+      },
+      {
+        "heading": "What a child learns here",
+        "blocks": [
+          { "type": "p", "text": "The first months are for balance, pushing, gliding and stopping. After that the training turns to speed: stance, corners, crossovers and starts. [Speed skating at Trueno](/programmes/speed-skating) describes the whole path." }
+        ]
+      },
+      {
+        "heading": "The rest of Maharashtra",
+        "blocks": [
+          { "type": "p", "text": "Gondia is the only place in Maharashtra where we run a public batch today. Schools in Nagpur, Pune or [Mumbai](/skating-classes/mumbai) can invite us for a camp or a school programme." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Is there a Trueno class in Nagpur?", "answer": "No. The nearest Trueno centre is in Gondia. A school in Nagpur with a flat court and thirty interested children can ask us to start one." },
+      { "question": "Does my child need to study at Riverdale World School?", "answer": "No. The batch takes students of the school and children from outside." },
+      { "question": "My child finishes tuition at six. Is that too late?", "answer": "No. Training starts at 6:30 pm." }
+    ]
+  },
+  {
+    "slug": "sambalpur",
+    "city": "Sambalpur",
+    "state": "Odisha",
+    "title": "Skating Classes in Sambalpur, Odisha | Trueno Sports",
+    "description": "Speed roller skating in Sambalpur at Delhi Public School, Monday to Friday, 5:30–6:30 pm. Trueno's centre in Odisha, open to children from other schools.",
+    "label": "Skating classes in Sambalpur",
+    "headline": "Sambalpur {rolls at 5:30.}",
+    "intro": "Trueno's centre in Odisha is on the campus of Delhi Public School in Sambalpur. Speed skating runs Monday to Friday, 5:30 to 6:30 pm, for students of the school and for children from outside.",
+    "updated": "2026-12-23",
+    "nearby": ["mahasamund", "raipur"],
+    "sections": [
+      {
+        "heading": "Coached to one standard",
+        "blocks": [
+          { "type": "p", "text": "Sambalpur is our easternmost centre, but the rules are the same as in Durg, where Trueno began in 2015. Every skater wears full protection. Every batch follows a written plan. A child moves up on a skill test." }
+        ]
+      },
+      {
+        "heading": "Other cities in Odisha",
+        "blocks": [
+          { "type": "p", "text": "We have no centre in Bhubaneswar, Cuttack, Rourkela or Jharsuguda. If your school has a flat, swept court and thirty children who want to skate, write to us. We look at the ground first and then send a written proposal. [Start with the school form](/schools#enquiry)." }
+        ]
+      },
+      {
+        "heading": "Skates: ask before you buy",
+        "blocks": [
+          { "type": "p", "text": "Shops sell tenacity, quad and inline skates, and the wrong pair makes the first month hard. [Our short guide](/guides/quad-inline-tenacity-skates) explains all three. The coach in Sambalpur can tell you which size your child needs." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Can children from other schools come to DPS Sambalpur for skating?", "answer": "Yes. The evening batch is open to outside skaters." },
+      { "question": "How often is the class?", "answer": "Five evenings a week, Monday to Friday, one hour each." },
+      { "question": "Which sport do you teach in Sambalpur?", "answer": "Speed skating, from the first steps to race training." }
+    ]
+  }
+]
