@@ -66,7 +66,7 @@ const QUESTIONS = [
   {
     question: "Which sports can I learn in Chhattisgarh?",
     answer:
-      "Speed skating at all our centres. Artistic skating and skateboarding have a weekly batch in [Raipur](/skating-classes/raipur) and come to other cities as clinics or holiday camps.",
+      "Speed skating at all our centres, and slalom at Khalsa Public School in [Durg](/skating-classes/durg). Artistic skating and skateboarding have a weekly batch in [Raipur](/skating-classes/raipur) and come to other cities as clinics or holiday camps.",
   },
   {
     question: "Who organises state championships?",
