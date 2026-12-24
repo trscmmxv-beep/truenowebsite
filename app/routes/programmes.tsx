@@ -23,7 +23,7 @@ export function meta({}: Route.MetaArgs) {
 const LEVELS = [
   {
     name: "Learn to skate",
-    age: "4+",
+    age: "3+",
     duration: "3–4 months",
     body: "Gear fitting, falling safely, balance, pushing, gliding and a controlled stop. Leaves able to move and stop without help.",
   },

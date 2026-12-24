@@ -5,7 +5,7 @@ import { EnquirySchema, INSTITUTION_TYPES, ENQUIRY_STATES } from "../lib/schemas
 import type { Programme } from "../lib/schemas";
 import { track } from "../lib/analytics";
 import { Button } from "./Button";
-import { Turnstile } from "./Turnstile";
+import { useFormGuard } from "../lib/form-guard";
 
 const inputClass =
   "w-full rounded border border-[#E5E1DC] bg-white px-4 py-3 font-sans text-[0.9375rem] text-carbon focus:border-carbon focus:outline-none";
@@ -57,7 +57,7 @@ export function EnquiryForm({ programmes }: { programmes: Programme[] }) {
   const navigate = useNavigate();
   const [values, setValues] = useState(initialValues);
   const [consent, setConsent] = useState(false);
-  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
+  const guard = useFormGuard();
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<"idle" | "submitting" | "error">("idle");
   const [submitError, setSubmitError] = useState<string | null>(null);
@@ -81,13 +81,6 @@ export function EnquiryForm({ programmes }: { programmes: Programme[] }) {
       return;
     }
 
-    if (!turnstileToken) {
-      setErrors({});
-      setStatus("error");
-      setSubmitError("Please complete the verification challenge.");
-      return;
-    }
-
     setErrors({});
     setStatus("submitting");
     setSubmitError(null);
@@ -96,7 +89,7 @@ export function EnquiryForm({ programmes }: { programmes: Programme[] }) {
       const response = await fetch("/api/enquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...result.data, turnstileToken }),
+        body: JSON.stringify({ ...result.data, guard: guard.values() }),
       });
 
       if (!response.ok) {
@@ -114,7 +107,7 @@ export function EnquiryForm({ programmes }: { programmes: Programme[] }) {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="mt-10 space-y-6">
+    <form onFocus={guard.start} onSubmit={handleSubmit} noValidate className="mt-10 space-y-6">
       <div className="grid gap-6 md:grid-cols-2">
         <Field label="Institution name" htmlFor="institutionName" error={errors.institutionName}>
           <input
@@ -300,7 +293,7 @@ export function EnquiryForm({ programmes }: { programmes: Programme[] }) {
         {errors.consent && <p className="mt-1 text-sm text-red">{errors.consent}</p>}
       </div>
 
-      <Turnstile onVerify={setTurnstileToken} onExpire={() => setTurnstileToken(null)} />
+      {guard.field}
 
       {status === "error" && submitError && <p className="text-sm text-red">{submitError}</p>}
 

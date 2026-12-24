@@ -19,7 +19,7 @@ export function meta({}: Route.MetaArgs) {
     path: "/",
     title: "Roller Skating Academy in Chhattisgarh | Trueno Sports",
     description:
-      "Roller skating classes at 14 centres in Chhattisgarh, Madhya Pradesh, Maharashtra and Odisha: speed, artistic, skateboarding. Weekday evenings, from age 4.",
+      "Roller skating classes at 14 centres in Chhattisgarh, Madhya Pradesh, Maharashtra and Odisha: speed, artistic, skateboarding. Weekday evenings, from age 3.",
     jsonLd: [organizationSchema([...STATE_ORDER]), websiteSchema],
   });
 }

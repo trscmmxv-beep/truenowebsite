@@ -78,7 +78,7 @@ async function getAccessToken(saKeyJson: string): Promise<string> {
 }
 
 export async function appendEnquiryRow(env: Env, enquiry: Enquiry): Promise<void> {
-  const accessToken = await getAccessToken(env.GOOGLE_SA_KEY);
+  const accessToken = await getAccessToken(env.GOOGLE_SA_KEY ?? "");
 
   const row = [
     new Date().toISOString(),
@@ -115,7 +115,7 @@ export async function appendEnquiryRow(env: Env, enquiry: Enquiry): Promise<void
 
 // §7.3 "POST /api/host-event — same pattern, different fields and sheet tab."
 export async function appendHostEventRow(env: Env, hostEvent: HostEvent): Promise<void> {
-  const accessToken = await getAccessToken(env.GOOGLE_SA_KEY);
+  const accessToken = await getAccessToken(env.GOOGLE_SA_KEY ?? "");
 
   const row = [
     new Date().toISOString(),

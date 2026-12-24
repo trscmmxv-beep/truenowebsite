@@ -72,19 +72,10 @@ npx wrangler versions deploy
 
 ## Secrets
 
-`POST /api/enquiry` (BUILD-SPEC.md §7.3) needs four secrets, set per environment via
-`wrangler secret put <NAME>` — never committed to the repo:
-
-- `GOOGLE_SA_KEY` — the JSON key for a Google service account with edit access to the
-  enquiries Sheet (shared with the service account's `client_email`). Used to sign a JWT
-  and append rows to a tab named `Enquiries`, in this column order: timestamp,
-  institutionName, institutionType, contactName, designation, phone, email, city, state,
-  studentCount, surfaceAvailable, surfaceType, programme, preferredStart, message.
-- `SHEET_ID` — the target Google Sheet's ID (from its URL).
-- `RESEND_KEY` — a Resend API key. The sending domain (`truenosports.com`) must be verified
-  in Resend first.
-- `TURNSTILE_SECRET` — the Cloudflare Turnstile secret key, paired with the public
-  `VITE_TURNSTILE_SITE_KEY` build variable.
+The forms email the owner through Cloudflare Email Service (binding `EMAIL` in wrangler.jsonc). It needs no key,
+but the address must be a confirmed destination address in the Cloudflare account. Spam protection is in
+`worker/guard.ts`. Two optional secrets switch on a copy in a Google Sheet: `GOOGLE_SA_KEY` (service account JSON
+key) and `SHEET_ID`.
 
 For local development, copy `.dev.vars.example` to `.dev.vars` and fill in real values —
 `.dev.vars` is gitignored.

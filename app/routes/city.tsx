@@ -58,7 +58,7 @@ export function meta({ loaderData }: Route.MetaArgs) {
 }
 
 const GOOD_TO_KNOW = [
-  { title: "Age", body: "The first level is for age 4 and up." },
+  { title: "Age", body: "The first level is for age 3 and up." },
   { title: "Gear", body: "Helmet, knee pads, elbow pads and wrist guards, in every session." },
   { title: "Fee", body: "Paid monthly or yearly in our app. Ask on WhatsApp for the current fee." },
 ];

@@ -4,17 +4,17 @@
     "name": "What is the right age to start skating?",
     "summary": "What to expect at 3, at 4 to 6, at 7 to 10 and later, how long it takes, and how to tell that a child is ready.",
     "title": "What Is the Right Age to Start Skating? | Trueno Sports",
-    "description": "Most children can start roller skating at about 4. What to expect at each age, how long it takes, signs that a child is ready, and why skateboarding waits.",
+    "description": "Children can start roller skating at 3. What to expect at each age, how long it takes, signs that a child is ready, and why skateboarding waits.",
     "label": "What is the right age to start skating?",
-    "headline": "Four is {a good start.}",
-    "intro": "Most children can begin skating lessons at about four. Before that it is play. After that there is no real upper limit: a beginner of twelve or thirty takes the same first steps.",
+    "headline": "Three is {early enough.}",
+    "intro": "At Trueno children can begin at three. At that age it is mostly play and balance, and by four or five most follow a class with ease. There is no real upper limit: a beginner of twelve or thirty takes the same first steps.",
     "published": "2026-12-23",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "The short answer",
         "blocks": [
-          { "type": "p", "text": "We know of no official minimum age for roller skating. At Trueno the first level, [Learn to Skate](/programmes/learn-to-skate), is for age 4 and up. Artistic skating and slalom begin at about 5, skateboarding at 6." }
+          { "type": "p", "text": "We know of no official minimum age for roller skating. At Trueno the first level, [Learn to Skate](/programmes/learn-to-skate), is for age 3 and up. Artistic skating and slalom begin at about 5, skateboarding at 6." }
         ]
       },
       {
@@ -24,7 +24,7 @@
             "type": "table",
             "head": ["Age", "What usually works", "Keep in mind"],
             "rows": [
-              ["3", "Standing, marching and short rolls with a parent's hand", "Many three-year-olds cannot follow a group class yet"],
+              ["3", "Standing, marching, short rolls and a lot of play", "Some are ready for a group and some need a few more months. Ask the coach"],
               ["4 to 6", "The first level: balance, falling, pushing, stopping", "Short tasks and many repeats. Guards must fit small wrists"],
               ["7 to 10", "Fast progress, first school and club meets", "A good time to try a race, if the child wants to"],
               ["11 to 17", "Strength helps, so skills come quickly", "A beginner should train with beginners, whatever the age"],
@@ -62,7 +62,7 @@
     "questions": [
       { "question": "Can a 4-year-old do roller skating?", "answer": "Yes, in a class made for that age: short tasks, full protection and a coach who teaches falling first." },
       { "question": "Is 13 too late to start skating?", "answer": "No. A teenager often learns faster than a small child. In Indian speed skating the age groups go on to 15, 18 and above." },
-      { "question": "Is there an age limit for skating classes?", "answer": "At Trueno the first level starts at 4. There is no upper limit, because our batches are open to any skater." }
+      { "question": "Is there an age limit for skating classes?", "answer": "At Trueno the first level starts at 3. There is no upper limit, because our batches are open to any skater." }
     ],
     "sources": [
       { "label": "World Health Organization: physical activity fact sheet", "href": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity" },
@@ -85,7 +85,7 @@
     "headline": "Three kinds {of wheels.}",
     "intro": "Indian shops sell three kinds of roller skates: tenacity, quad and inline. For a small child's first months a steady four-wheel pair is fine. For racing, a skater chooses quad or inline and stays with it for the season.",
     "published": "2026-12-23",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "The three types at a glance",
@@ -163,7 +163,7 @@
     "headline": "From a school meet {to the nationals.}",
     "intro": "A child's first skating competition is usually a school or club meet. After that come district, state and national events. This guide explains who runs them, what you need to register and how to prepare.",
     "published": "2026-12-23",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "The ladder",
@@ -235,7 +235,7 @@
     "headline": "What a child {really gets.}",
     "intro": "Skating is exercise that children ask for. Studies show gains in balance and leg strength within weeks. Other promises, such as growing taller, have no proof that we know of. This guide keeps the two apart.",
     "published": "2026-12-23",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "Better balance and stronger legs",
@@ -269,7 +269,7 @@
       }
     ],
     "questions": [
-      { "question": "Is skating good for a 3-year-old?", "answer": "As play with a parent, yes. For a group class we recommend waiting until about 4. See [the right age to start](/guides/best-age-to-start-skating)." },
+      { "question": "Is skating good for a 3-year-old?", "answer": "Yes, if it stays playful. Trueno takes children from 3, and the coach sees whether a child is ready for the group. See [the right age to start](/guides/best-age-to-start-skating)." },
       { "question": "Can a child skate every day?", "answer": "Our batches run five evenings a week, and many children come to all of them. A tired, ill or hurting child should take a break." },
       { "question": "Is roller skating better than running?", "answer": "It is different. Running needs no gear. Skating trains balance and the sideways push of the legs. The better one is the one your child keeps doing." }
     ],

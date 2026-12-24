@@ -28,7 +28,7 @@ export const FORMATS = [
   {
     slug: "camp",
     name: "Seasonal camp",
-    who: "Everyone, 4 and up",
+    who: "Everyone, 3 and up",
     body: "Summer and winter intensives in the school holidays. Longer sessions, more reps, a fun competition on the last day. The fastest way to move up a level.",
     detail: "1–2 weeks · Summer and winter",
     image: "ph-camp",
