@@ -1,17 +1,20 @@
 import type { Route } from "./+types/contact";
 import { Reveal } from "../components/Reveal";
 import { ContactForm } from "../components/ContactForm";
+import { PageTitle } from "../components/PageTitle";
 import { SectionLabel } from "../components/SectionLabel";
 import { SOCIAL_LINKS, CONTACT } from "../lib/nav";
+import { officeSchema } from "../lib/schema";
+import { seo } from "../lib/site";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Contact — Trueno Sports" },
-    {
-      name: "description",
-      content: "Call, WhatsApp or email Trueno Sports in Durg, Chhattisgarh. Office hours, map and a short contact form.",
-    },
-  ];
+  return seo({
+    path: "/contact",
+    title: "Contact Trueno Sports, Durg: Phone, WhatsApp, Address",
+    description:
+      "Call or WhatsApp Trueno Sports on +91 93264 79137. Office in Santrabadi, Durg, Chhattisgarh, open Monday to Saturday, 10 am to 7 pm. Map and contact form.",
+    jsonLd: [officeSchema],
+  });
 }
 
 const CHANNELS = [
@@ -43,10 +46,9 @@ export default function Contact() {
     <main>
       <section className="bg-carbon px-6 pt-16 pb-12 text-white md:pt-24 md:pb-16">
         <div className="mx-auto max-w-[1200px]">
-          <SectionLabel onDark>Contact</SectionLabel>
-          <h1 className="max-w-4xl font-display text-h1 font-extrabold text-white">
+          <PageTitle label="Contact Trueno Sports, Durg">
             Talk to a <span className="text-thunder">coach.</span>
-          </h1>
+          </PageTitle>
           <p className="mt-6 max-w-2xl text-body text-white/80">
             Not a call centre. The number below is answered by someone who skates.
           </p>

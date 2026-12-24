@@ -1,4 +1,4 @@
-// Spec 7.5 — resizes assets-src/ photos to 1600px/800px AVIF+WebP+JPEG,
+// Spec 7.5 — resizes assets-src/ photos to 1600px/1200px/800px AVIF+WebP+JPEG,
 // generates a blur placeholder per image, and writes content/images.json.
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -14,7 +14,7 @@ const manifestPath = path.join(projectRoot, "content", "images.json");
 // goes through this photo pipeline (JPEG output would drop its transparency).
 const SKIP_TOP_LEVEL_DIRS = new Set(["logos"]);
 const IMAGE_EXTENSIONS = new Set([".jpg", ".jpeg", ".png"]);
-const WIDTHS = [1600, 800];
+const WIDTHS = [1600, 1200, 800];
 const MAX_BYTES = 200 * 1024;
 
 // Steps quality down from `start` until the encode fits MAX_BYTES or hits `floor`,
@@ -139,7 +139,7 @@ async function main() {
     totalAfter += result.outputBytes;
     allOversized.push(...result.oversized);
     console.log(
-      `${result.slug}: ${(result.sourceBytes / 1024 / 1024).toFixed(2)}MB -> ${(result.outputBytes / 1024).toFixed(0)}KB (6 files)`,
+      `${result.slug}: ${(result.sourceBytes / 1024 / 1024).toFixed(2)}MB -> ${(result.outputBytes / 1024).toFixed(0)}KB (9 files)`,
     );
   }
 

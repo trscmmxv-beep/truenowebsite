@@ -40,7 +40,16 @@ export function AlbumLightbox({
 
 // Photo-first album grid: the cover is the card, the caption sits on top of it.
 // Shared by /gallery and the event sections of /events.
-export function AlbumGrid({ albums, columns = 3 }: { albums: GalleryAlbum[]; columns?: 2 | 3 | 4 }) {
+export function AlbumGrid({
+  albums,
+  columns = 3,
+  onFirstScreen = false,
+}: {
+  albums: GalleryAlbum[];
+  columns?: 2 | 3 | 4;
+  /** true where the grid is the first thing on the page: its first row then loads at once. */
+  onFirstScreen?: boolean;
+}) {
   const [openAlbum, setOpenAlbum] = useState<number | null>(null);
   const trigger = useRef<HTMLElement | null>(null);
 
@@ -69,9 +78,10 @@ export function AlbumGrid({ albums, columns = 3 }: { albums: GalleryAlbum[]; col
           >
             <Picture
               image={album.cover}
-              alt=""
+              alt={`${album.title}, ${album.city}`}
               sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-              loading={albumIndex < columns ? "eager" : "lazy"}
+              loading={onFirstScreen && albumIndex < columns ? "eager" : "lazy"}
+              fetchPriority={onFirstScreen && albumIndex === 0 ? "high" : "auto"}
               className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-carbon/90 via-carbon/20 to-transparent" />

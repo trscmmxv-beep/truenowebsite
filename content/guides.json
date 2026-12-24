@@ -1,0 +1,287 @@
+[
+  {
+    "slug": "best-age-to-start-skating",
+    "name": "What is the right age to start skating?",
+    "summary": "What to expect at 3, at 4 to 6, at 7 to 10 and later, how long it takes, and how to tell that a child is ready.",
+    "title": "What Is the Right Age to Start Skating? | Trueno Sports",
+    "description": "Most children can start roller skating at about 4. What to expect at each age, how long it takes, signs that a child is ready, and why skateboarding waits.",
+    "label": "What is the right age to start skating?",
+    "headline": "Four is {a good start.}",
+    "intro": "Most children can begin skating lessons at about four. Before that it is play. After that there is no real upper limit: a beginner of twelve or thirty takes the same first steps.",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "sections": [
+      {
+        "heading": "The short answer",
+        "blocks": [
+          { "type": "p", "text": "We know of no official minimum age for roller skating. At Trueno the first level, [Learn to Skate](/programmes/learn-to-skate), is for age 4 and up. Artistic skating and slalom begin at about 5, skateboarding at 6." }
+        ]
+      },
+      {
+        "heading": "What to expect at each age",
+        "blocks": [
+          {
+            "type": "table",
+            "head": ["Age", "What usually works", "Keep in mind"],
+            "rows": [
+              ["3", "Standing, marching and short rolls with a parent's hand", "Many three-year-olds cannot follow a group class yet"],
+              ["4 to 6", "The first level: balance, falling, pushing, stopping", "Short tasks and many repeats. Guards must fit small wrists"],
+              ["7 to 10", "Fast progress, first school and club meets", "A good time to try a race, if the child wants to"],
+              ["11 to 17", "Strength helps, so skills come quickly", "A beginner should train with beginners, whatever the age"],
+              ["Adults", "The same first steps as a child", "Falls hurt more. Never leave out the wrist guards"]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Five signs that a child is ready",
+        "blocks": [
+          { "type": "list", "items": ["Stands on one foot for a few seconds", "Runs, turns and stops without falling often", "Listens to a grown-up for a few minutes at a time", "Accepts a helmet and guards", "Asks to skate"] },
+          { "type": "p", "text": "The last one matters most. A child who wants to skate forgives a fall. A child who was sent does not." }
+        ]
+      },
+      {
+        "heading": "How long does it take to learn?",
+        "blocks": [
+          { "type": "p", "text": "With regular evening practice, plan for three to four months until a child can move and stop without help. The next stage, with crossovers and turns, takes six to twelve months. A child who practises once a week needs much longer than one who comes most evenings." }
+        ]
+      },
+      {
+        "heading": "How much practice is healthy?",
+        "blocks": [
+          { "type": "p", "text": "The World Health Organization advises an average of at least [60 minutes of moderate to vigorous movement a day](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) for ages 5 to 17. An evening class fits well into that. A tired or ill child should rest." }
+        ]
+      },
+      {
+        "heading": "Why skateboarding waits until six",
+        "blocks": [
+          { "type": "p", "text": "On a skateboard the feet are not fixed, and falls come without warning. The American Academy of Pediatrics advises that [children under five do not ride skateboards](https://orthoinfo.aaos.org/en/staying-healthy/skateboarding-safety) and that children from six to ten have an adult close by. Trueno takes skateboarders from age 6." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Can a 4-year-old do roller skating?", "answer": "Yes, in a class made for that age: short tasks, full protection and a coach who teaches falling first." },
+      { "question": "Is 13 too late to start skating?", "answer": "No. A teenager often learns faster than a small child. In Indian speed skating the age groups go on to 15, 18 and above." },
+      { "question": "Is there an age limit for skating classes?", "answer": "At Trueno the first level starts at 4. There is no upper limit, because our batches are open to any skater." }
+    ],
+    "sources": [
+      { "label": "World Health Organization: physical activity fact sheet", "href": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity" },
+      { "label": "American Academy of Orthopaedic Surgeons: skateboarding safety", "href": "https://orthoinfo.aaos.org/en/staying-healthy/skateboarding-safety" },
+      { "label": "Roller Skating Federation of India: bulletin of the 12th ranking event, Ranchi 2026 (age groups)", "href": "https://indiaskate.com/wp-content/uploads/2026/05/BULLETIN1-12TH-RANKING-RANCHI-2026.pdf" }
+    ],
+    "related": [
+      { "label": "Skating classes for beginners", "href": "/programmes/learn-to-skate" },
+      { "label": "Which skates to buy first", "href": "/guides/quad-inline-tenacity-skates" },
+      { "label": "Find a centre near you", "href": "/centres" }
+    ]
+  },
+  {
+    "slug": "quad-inline-tenacity-skates",
+    "name": "Tenacity, quad or inline skates: which to buy first?",
+    "summary": "The three types you find in Indian shops, who each one suits, and what to check before you pay.",
+    "title": "Tenacity, Quad or Inline Skates? A Simple Guide | Trueno",
+    "description": "What tenacity skates, quad skates and inline skates are, which suits a beginner, which is for racing, and what to check before you buy a pair for a child.",
+    "label": "Tenacity, quad and inline skates compared",
+    "headline": "Three kinds {of wheels.}",
+    "intro": "Indian shops sell three kinds of roller skates: tenacity, quad and inline. For a small child's first months a steady four-wheel pair is fine. For racing, a skater chooses quad or inline and stays with it for the season.",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "sections": [
+      {
+        "heading": "The three types at a glance",
+        "blocks": [
+          {
+            "type": "table",
+            "head": ["Type", "Wheels", "Good for", "Weak point"],
+            "rows": [
+              ["Tenacity", "Four rubber wheels in two pairs under a metal plate", "First steps and a small budget", "Heavy and slow, not made for racing"],
+              ["Quad", "Four wheels in two pairs under a fixed boot", "Steady start, artistic skating, quad races", "Slower than inline on a long straight"],
+              ["Inline", "Wheels in one line under a boot", "Speed, long glides, slalom", "Needs more balance at first and an exact fit"]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What are tenacity skates?",
+        "blocks": [
+          { "type": "p", "text": "Tenacity is the shop name for the traditional beginner skate in India. Sellers describe it as [a metal-topped model with rubber wheels, made for beginners](https://www.khelmart.com/yorki-roller-skates-sr-tanacity). The wheels sit in two pairs, so it stands steady like a quad skate." },
+          { "type": "p", "text": "It is the cheapest of the three. One online offer we saw in December 2026 was Rs 1,450 for a pair. It will take a child through the first months. For regular training, plan to change to a quad or an inline pair with a proper boot." }
+        ]
+      },
+      {
+        "heading": "Quad or inline for a beginner?",
+        "blocks": [
+          { "type": "p", "text": "Both can be learned from zero. SkatePro, a large skate shop, writes that [young children profit from the side stability of quads](https://www.skatepro.net/a5.htm). Inline skates are faster and harder at the start. Quads have a weak side too: the wheels stand closer together, so it is easier to fall backwards." },
+          { "type": "p", "text": "A school study in the United States compared the two. Seventy-one pupils of about ten years had a six-week skating unit in PE. [The quad group then held its balance longer than the inline group](https://katalog.lib.cas.cz/KNAV/EdsRecord/edb,151679312). It was one small study, so take it as a hint and no more." },
+          { "type": "p", "text": "In practice the choice depends on the plan. For artistic skating, take quads. For slalom, take inline. For speed, ask your coach, because races are held on both." }
+        ]
+      },
+      {
+        "heading": "If your child wants to compete",
+        "blocks": [
+          { "type": "p", "text": "The Roller Skating Federation of India runs separate speed races for inline and for quad skates. [A skater entered in one may not race in the other](https://indiaskate.com/wp-content/uploads/2025/05/9thnrsc25.pdf). So decide with the coach before the season, and before you pay for racing skates. More in [our guide to competitions](/guides/skating-competitions-india)." }
+        ]
+      },
+      {
+        "heading": "Six checks before you pay",
+        "blocks": [
+          { "type": "steps", "items": [
+            { "title": "Size", "body": "Measure the foot in centimetres with a sock on. Do not buy two sizes bigger to grow into. A loose skate twists the ankle." },
+            { "title": "Ankle", "body": "The boot should hold the ankle upright when the child stands." },
+            { "title": "Wheels", "body": "Spin each one. It should turn freely and evenly." },
+            { "title": "Fastening", "body": "Laces, strap and buckle must close tight and stay closed." },
+            { "title": "Protection", "body": "Buy the helmet, knee pads, elbow pads and wrist guards on the same day. Keep part of the budget for them." },
+            { "title": "Coach", "body": "Send the coach a photo of the pair before you buy. It takes one minute." }
+          ] }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Are tenacity skates and quad skates the same?", "answer": "They have the same wheel layout, two pairs. A quad skate has a fixed boot and better wheels. A tenacity skate is the simpler, cheaper version." },
+      { "question": "Which skates are best for a 5-year-old?", "answer": "A light, steady pair in the right size. Tenacity or quad skates are the usual start. Some children begin on small inline skates and do well." },
+      { "question": "Do I need to buy skates before the first class?", "answer": "No. Ask the coach at your centre first." }
+    ],
+    "sources": [
+      { "label": "KhelMart: Yorki tenacity skates, product text", "href": "https://www.khelmart.com/yorki-roller-skates-sr-tanacity" },
+      { "label": "SkatePro: skates for children", "href": "https://www.skatepro.net/a5.htm" },
+      { "label": "Lange and others (2021), Physical Educator 78(4): effect of a skating unit on fitness in fifth-grade students", "href": "https://katalog.lib.cas.cz/KNAV/EdsRecord/edb,151679312" },
+      { "label": "Roller Skating Federation of India: 9th ranking road speed skating championships 2025, rules for inline and quad", "href": "https://indiaskate.com/wp-content/uploads/2025/05/9thnrsc25.pdf" }
+    ],
+    "related": [
+      { "label": "Skating classes for beginners", "href": "/programmes/learn-to-skate" },
+      { "label": "Speed skating on inline and quad", "href": "/programmes/speed-skating" },
+      { "label": "What is the right age to start?", "href": "/guides/best-age-to-start-skating" }
+    ]
+  },
+  {
+    "slug": "skating-competitions-india",
+    "name": "How to enter skating competitions in India",
+    "summary": "From the first school meet to the nationals: who runs what, registration, age groups, and how to prepare for race day.",
+    "title": "How to Enter Skating Competitions in India | Trueno Sports",
+    "description": "How roller skating competitions work in India: school and club meets, district, state and national level, RSFI registration, age groups, inline and quad.",
+    "label": "How to enter skating competitions in India",
+    "headline": "From a school meet {to the nationals.}",
+    "intro": "A child's first skating competition is usually a school or club meet. After that come district, state and national events. This guide explains who runs them, what you need to register and how to prepare.",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "sections": [
+      {
+        "heading": "The ladder",
+        "blocks": [
+          { "type": "steps", "items": [
+            { "title": "School and club meets", "body": "The place for a first start. Short distances, many beginners, medals close to home. Open championships like the M-Power Championship in Durg also belong here." },
+            { "title": "District", "body": "The best skaters of a district are selected for the state championship." },
+            { "title": "State", "body": "Run by the state association, in Chhattisgarh the Chhattisgarh Roller Skating Association. The state team for the nationals is chosen on results." },
+            { "title": "National", "body": "National championships and ranking events of the Roller Skating Federation of India (RSFI)." }
+          ] }
+        ]
+      },
+      {
+        "heading": "Registration with the federation",
+        "blocks": [
+          { "type": "p", "text": "[Only skaters registered with the RSFI](https://indiaskate.com/wp-content/uploads/2025/05/9thnrsc25.pdf) may start in its championships, and the registration is [renewed every year](https://indiaskate.com/wp-content/uploads/2026/05/BULLETIN1-12TH-RANKING-RANCHI-2026.pdf). Your club or coach normally tells you what to fill in and by when. Start early: for the June 2026 ranking event the entry was open from 15 May to 10 June only." },
+          { "type": "p", "text": "Each event also has its own entry fee. At the national road championship of June 2025 it was Rs 750. Keep the child's birth certificate, photos and identity papers ready. The exact list is in the circular of the event." }
+        ]
+      },
+      {
+        "heading": "Age groups",
+        "blocks": [
+          { "type": "p", "text": "For speed skating the RSFI used these groups in [its 2026 ranking event](https://indiaskate.com/wp-content/uploads/2026/05/BULLETIN1-12TH-RANKING-RANCHI-2026.pdf):" },
+          { "type": "list", "items": ["6 to 8 years", "8 to 10 years", "10 to 12 years", "12 to 15 years", "15 to 18 years", "Above 18"] },
+          { "type": "p", "text": "In 2025 and in 2026 the child's age on 31 December of the year decided the group, and a skater could not move up into an older one. Rules can change, so check the circular before you enter, above all if a birthday is close to a limit." }
+        ]
+      },
+      {
+        "heading": "Inline or quad: choose one",
+        "blocks": [
+          { "type": "p", "text": "The races are separate, and [an inline skater may not start in the quad races](https://indiaskate.com/wp-content/uploads/2025/05/9thnrsc25.pdf) of the same event. If you are not sure which suits your child, read [our comparison of the skates](/guides/quad-inline-tenacity-skates) and ask the coach." }
+        ]
+      },
+      {
+        "heading": "A calm first race day",
+        "blocks": [
+          { "type": "list", "items": ["Check wheels, screws and laces the evening before.", "Pack helmet, guards, start number, papers, water and a light snack.", "Come early, so that the child can look at the track.", "Warm up without skates first, then with skates.", "Agree on one small goal, such as a clean start. Leave the medal out of it."] }
+        ]
+      },
+      {
+        "heading": "What Trueno does",
+        "blocks": [
+          { "type": "p", "text": "Our coaches decide with the family when a skater is ready, prepare the skater and take care of the entry. We also [organise championships](/events) for schools and cities. We do not promise selection at any level." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "What is the minimum age for a skating competition?", "answer": "For the RSFI's 2026 ranking event a child had to be at least 6 on 31 December 2026. School and club meets sometimes have fun races for younger children." },
+      { "question": "Can my child compete without a club?", "answer": "For a school meet, yes. For federation events you need the registration, and a club or coach makes the entry far easier." },
+      { "question": "Where do I find the dates for this year?", "answer": "On the website of the Roller Skating Federation of India, indiaskate.com, and from your state association. Your coach will know the local ones." }
+    ],
+    "sources": [
+      { "label": "Roller Skating Federation of India: ranking event 2026, bulletin 1", "href": "https://indiaskate.com/wp-content/uploads/2026/05/BULLETIN1-12TH-RANKING-RANCHI-2026.pdf" },
+      { "label": "Roller Skating Federation of India: 9th ranking road speed skating championships, Kolkata 2025, circular", "href": "https://indiaskate.com/wp-content/uploads/2025/05/9thnrsc25.pdf" }
+    ],
+    "related": [
+      { "label": "Speed skating coaching", "href": "/programmes/speed-skating" },
+      { "label": "Our events and photos", "href": "/events" },
+      { "label": "Find a centre near you", "href": "/centres" }
+    ]
+  },
+  {
+    "slug": "benefits-of-roller-skating-for-children",
+    "name": "Benefits of roller skating for children",
+    "summary": "What studies say about balance, strength and daily movement, what skating cannot promise, and how to keep it safe.",
+    "title": "Benefits of Roller Skating for Children | Trueno Sports",
+    "description": "What research says about skating and a child's balance, strength and daily exercise, what skating cannot promise, and how to keep it safe. With sources.",
+    "label": "Benefits of roller skating for children",
+    "headline": "What a child {really gets.}",
+    "intro": "Skating is exercise that children ask for. Studies show gains in balance and leg strength within weeks. Other promises, such as growing taller, have no proof that we know of. This guide keeps the two apart.",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "sections": [
+      {
+        "heading": "Better balance and stronger legs",
+        "blocks": [
+          { "type": "p", "text": "In [a study with twenty children aged 11 and 12](https://pubmed.ncbi.nlm.nih.gov/24665789/), half of them had inline skating in PE for four weeks, twice a week for ninety minutes. Compared with the others, they balanced clearly better afterwards and jumped about 8 per cent higher. The group was small, but the result fits what the sport asks for: every push is a short stand on one leg." }
+        ]
+      },
+      {
+        "heading": "A good part of the daily hour",
+        "blocks": [
+          { "type": "p", "text": "Children from 5 to 17 should move for [an average of at least 60 minutes a day](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) with some effort, says the World Health Organization. It also recommends work for muscles and bones on three days a week. Skating covers both in one go, and an evening batch gives it a fixed place in the week." }
+        ]
+      },
+      {
+        "heading": "Falling, and getting up again",
+        "blocks": [
+          { "type": "p", "text": "Every beginner falls. In our classes it is a lesson of its own: how to go down on the pads and how to stand up without help. Children learn early that a mistake is not the end of the session." }
+        ]
+      },
+      {
+        "heading": "What skating cannot promise",
+        "blocks": [
+          { "type": "list", "items": ["Height: we know of no good evidence that skating makes a child taller.", "Weight: skating uses energy, but weight also depends on food, sleep and health. Ask a doctor, not a coach.", "ADHD or autism: movement is good for most children, but skating is not a treatment. Talk to the child's doctor or therapist first, and tell the coach what helps your child."] }
+        ]
+      },
+      {
+        "heading": "The risk, and how to make it small",
+        "blocks": [
+          { "type": "p", "text": "Skating has a real risk of injury. Hurt wrists are common, because children put their hands out when they fall. [Wrist guards reduce the number of these fractures](https://orthoinfo.aaos.org/en/staying-healthy/skateboarding-safety), as skateboarding research shows. Wear a helmet, wrist guards, knee pads and elbow pads every time. Skate on a clean, flat surface away from traffic, and learn to stop before learning to go fast." }
+        ]
+      }
+    ],
+    "questions": [
+      { "question": "Is skating good for a 3-year-old?", "answer": "As play with a parent, yes. For a group class we recommend waiting until about 4. See [the right age to start](/guides/best-age-to-start-skating)." },
+      { "question": "Can a child skate every day?", "answer": "Our batches run five evenings a week, and many children come to all of them. A tired, ill or hurting child should take a break." },
+      { "question": "Is roller skating better than running?", "answer": "It is different. Running needs no gear. Skating trains balance and the sideways push of the legs. The better one is the one your child keeps doing." }
+    ],
+    "sources": [
+      { "label": "Muehlbauer, Kuehnen and Granacher (2013): inline skating for balance and strength promotion in children during physical education", "href": "https://pubmed.ncbi.nlm.nih.gov/24665789/" },
+      { "label": "World Health Organization: physical activity fact sheet", "href": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity" },
+      { "label": "American Academy of Orthopaedic Surgeons: skateboarding safety", "href": "https://orthoinfo.aaos.org/en/staying-healthy/skateboarding-safety" }
+    ],
+    "related": [
+      { "label": "Skating classes for beginners", "href": "/programmes/learn-to-skate" },
+      { "label": "What is the right age to start?", "href": "/guides/best-age-to-start-skating" },
+      { "label": "Skating for schools", "href": "/schools" }
+    ]
+  }
+]

@@ -1,31 +1,24 @@
 import { useState } from "react";
 import type { Route } from "./+types/centres";
+import { Link } from "react-router";
 import { Reveal } from "../components/Reveal";
-import { Picture } from "../components/Picture";
-import { SectionLabel } from "../components/SectionLabel";
+import { CentreCard } from "../components/CentreCard";
+import { PageTitle } from "../components/PageTitle";
 import { CTABand } from "../components/CTABand";
-import { getActiveCentres, hasImage, STATE_ORDER } from "../lib/content";
-import { PROPOSAL_CTA, CONTACT } from "../lib/nav";
+import { getActiveCentres, STATE_ORDER } from "../lib/content";
+import { CITY_LINKS, PROPOSAL_CTA, REGION_LINKS } from "../lib/nav";
+import { seo } from "../lib/site";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Centres and timings — Trueno Sports" },
-    {
-      name: "description",
-      content:
-        "Every Trueno training centre across Chhattisgarh, Madhya Pradesh, Maharashtra and Odisha, with sports, evening timings and who can enrol.",
-    },
-  ];
+  return seo({
+    path: "/centres",
+    title: "Skating Classes Near You: Centres & Timings | Trueno Sports",
+    description:
+      "All 14 Trueno skating centres with timings: Durg, Bhilai, Raipur, Rajnandgaon, Dhamtari, Kanker, Mahasamund, Balaghat, Chhindwara, Gondia, Sambalpur.",
+  });
 }
 
 const FILTERS = ["All", ...STATE_ORDER] as const;
-
-const TYPE_LABEL = {
-  school: "School campus",
-  institute: "Institute campus",
-  community: "Community venue",
-  centre: "Trueno centre",
-} as const;
 
 export default function Centres() {
   const centres = getActiveCentres();
@@ -37,10 +30,9 @@ export default function Centres() {
     <main>
       <section className="bg-carbon px-6 pt-16 pb-12 text-white md:pt-24 md:pb-16">
         <div className="mx-auto max-w-[1200px]">
-          <SectionLabel onDark>Centres</SectionLabel>
-          <h1 className="max-w-4xl font-display text-h1 font-extrabold text-white">
+          <PageTitle label="Skating classes: centres and timings">
             {centres.length} training grounds. <span className="text-thunder">Open to all.</span>
-          </h1>
+          </PageTitle>
           <p className="mt-6 max-w-2xl text-body text-white/80">
             Trueno runs evening sessions on these campuses, Monday to Friday. A skater does not
             need to study at the host school to enrol — pick the nearest centre and message us.
@@ -76,82 +68,24 @@ export default function Centres() {
 
             <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {filtered.map((centre) => (
-                <article key={centre.id} className="flex flex-col border border-line bg-white hover:border-red">
-                  <div className="relative aspect-[16/10] overflow-hidden bg-carbon">
-                    {hasImage(centre.image) ? (
-                      <Picture
-                        image={centre.image}
-                        alt={`Trueno skaters training at ${centre.name}, ${centre.city}`}
-                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                        className="h-full w-full object-cover"
-                      />
-                    ) : centre.logo ? (
-                      // No session photo yet: the institution's crest on white, never an empty box.
-                      <div className="flex h-full w-full items-center justify-center bg-white p-8">
-                        <img
-                          src={centre.logo}
-                          alt={`${centre.name} logo`}
-                          loading="lazy"
-                          className="max-h-full max-w-[60%] object-contain"
-                        />
-                      </div>
-                    ) : (
-                      // No photo or logo yet: a typographic tile in the brand colours, never an empty box.
-                      <div className="flex h-full w-full items-end bg-carbon p-5">
-                        <span className="font-display text-[5rem] font-extrabold leading-none text-thunder/90">
-                          {centre.name
-                            .split(" ")
-                            .filter((w) => /^[A-Z]/.test(w))
-                            .map((w) => w[0])
-                            .slice(0, 3)
-                            .join("")}
-                        </span>
-                      </div>
-                    )}
-                    {hasImage(centre.image) && centre.logo && (
-                      <img
-                        src={centre.logo}
-                        alt={`${centre.name} logo`}
-                        loading="lazy"
-                        className="absolute bottom-4 right-4 h-16 w-16 bg-white object-contain p-1.5"
-                      />
-                    )}
-                    <span className="absolute left-4 top-4 -skew-x-[12deg] bg-red px-2 py-0.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-white">
-                      <span className="inline-block skew-x-[12deg]">{centre.state}</span>
-                    </span>
-                  </div>
-                  <div className="flex flex-1 flex-col p-5">
-                    <h2 className="font-display text-3xl font-extrabold leading-none text-carbon">{centre.name}</h2>
-                    <p className="mt-1 text-body text-ash">
-                      {centre.city} · {TYPE_LABEL[centre.type]}
-                    </p>
-                    <dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
-                      <div>
-                        <dt className="font-display text-xs font-bold uppercase tracking-[0.12em] text-ash">Sports</dt>
-                        <dd className="mt-1 font-semibold text-carbon">{centre.sports.join(", ")}</dd>
-                      </div>
-                      <div>
-                        <dt className="font-display text-xs font-bold uppercase tracking-[0.12em] text-ash">Timings</dt>
-                        <dd className="mt-1 font-semibold text-carbon">{centre.timings ?? "On request"}</dd>
-                      </div>
-                      <div className="col-span-2">
-                        <dt className="font-display text-xs font-bold uppercase tracking-[0.12em] text-ash">Open to</dt>
-                        <dd className="mt-1 font-semibold text-carbon">
-                          {centre.openTo === "both" ? "Students of the campus and outside skaters" : "Students of the campus"}
-                        </dd>
-                      </div>
-                    </dl>
-                    <a
-                      href={`${CONTACT.whatsappHref}?text=${encodeURIComponent(`Hi Trueno, I'd like to enrol at ${centre.name}, ${centre.city}.`)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-5 inline-flex self-start font-display text-base font-bold uppercase tracking-[0.08em] text-carbon underline decoration-red decoration-2 underline-offset-4 hover:text-red"
-                    >
-                      Enquire on WhatsApp →
-                    </a>
-                  </div>
-                </article>
+                <CentreCard key={centre.id} centre={centre} />
               ))}
+            </div>
+
+            <div className="mt-12 border-t border-line pt-6">
+              <h2 className="font-display text-h3 font-bold text-carbon">Skating classes by city</h2>
+              <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-body">
+                {[...CITY_LINKS, ...REGION_LINKS].map((place) => (
+                  <li key={place.href}>
+                    <Link
+                      to={place.href}
+                      className="inline-block py-1 font-semibold text-carbon underline decoration-red decoration-2 underline-offset-4 hover:text-red"
+                    >
+                      {place.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </section>

@@ -58,6 +58,9 @@ export const EventSchema = z.object({
   slug: z.string(),
   name: z.string(),
   date: z.string(),
+  // Exact days (YYYY-MM-DD). Needed only for upcoming events: they switch on the Event markup for Google.
+  startDate: z.iso.date().optional(),
+  endDate: z.iso.date().optional(),
   venue: z.string(),
   city: z.string(),
   state: z.string(),

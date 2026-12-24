@@ -1,0 +1,60 @@
+[
+  {
+    "division": "Durg division",
+    "districts": [
+      {"name": "Durg", "cities": ["durg", "bhilai"]},
+      {"name": "Rajnandgaon", "cities": ["rajnandgaon"]},
+      {"name": "Balod", "next": ["durg", "dhamtari", "rajnandgaon"]},
+      {"name": "Bemetara", "next": ["durg"]},
+      {"name": "Khairagarh-Chhuikhadan-Gandai", "next": ["rajnandgaon"]},
+      {"name": "Mohla-Manpur-Ambagarh Chowki", "next": ["rajnandgaon"]},
+      {"name": "Kabirdham (Kawardha)"}
+    ]
+  },
+  {
+    "division": "Raipur division",
+    "districts": [
+      {"name": "Raipur", "cities": ["raipur"]},
+      {"name": "Mahasamund", "cities": ["mahasamund"]},
+      {"name": "Dhamtari", "cities": ["dhamtari"]},
+      {"name": "Gariaband", "next": ["raipur", "dhamtari", "mahasamund"]},
+      {"name": "Baloda Bazar-Bhatapara", "next": ["raipur"]}
+    ]
+  },
+  {
+    "division": "Bastar division",
+    "districts": [
+      {"name": "Kanker", "cities": ["kanker"]},
+      {"name": "Kondagaon", "next": ["kanker"]},
+      {"name": "Narayanpur", "next": ["kanker"]},
+      {"name": "Bastar (Jagdalpur)"},
+      {"name": "Dantewada"},
+      {"name": "Bijapur"},
+      {"name": "Sukma"}
+    ]
+  },
+  {
+    "division": "Bilaspur division",
+    "districts": [
+      {"name": "Bilaspur"},
+      {"name": "Korba"},
+      {"name": "Raigarh"},
+      {"name": "Janjgir-Champa"},
+      {"name": "Mungeli"},
+      {"name": "Sakti"},
+      {"name": "Sarangarh-Bilaigarh", "next": ["mahasamund"]},
+      {"name": "Gaurela-Pendra-Marwahi"}
+    ]
+  },
+  {
+    "division": "Surguja division",
+    "districts": [
+      {"name": "Surguja (Ambikapur)"},
+      {"name": "Surajpur"},
+      {"name": "Koriya (Baikunthpur)"},
+      {"name": "Manendragarh-Chirmiri-Bharatpur"},
+      {"name": "Balrampur-Ramanujganj"},
+      {"name": "Jashpur"}
+    ]
+  }
+]

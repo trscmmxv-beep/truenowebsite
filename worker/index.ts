@@ -1,5 +1,6 @@
 import { createRequestHandler } from "react-router";
 import { ContactSchema, EnquirySchema, HostEventSchema, type Enquiry, type HostEvent } from "../app/lib/schemas";
+import { isGone, isTestHost, redirectTarget } from "./redirects";
 import { verifyTurnstile } from "./turnstile";
 import { appendEnquiryRow, appendHostEventRow } from "./google-sheets";
 import {
@@ -169,11 +170,25 @@ const PROTECT = {
   "Content-Security-Policy": "frame-ancestors 'none'",
 };
 
-async function page(request: Request): Promise<Response> {
-  const res = await requestHandler(request);
+function protect(res: Response, url: URL): Response {
   const out = new Response(res.body, res);
   for (const [k, v] of Object.entries(PROTECT)) out.headers.set(k, v);
+  // Test copies, and the raw data files behind page changes, stay out of Google.
+  if (isTestHost(url) || url.pathname.endsWith(".data")) out.headers.set("X-Robots-Tag", "noindex");
   return out;
+}
+
+async function page(request: Request, url: URL): Promise<Response> {
+  if (request.method === "GET" || request.method === "HEAD") {
+    if (isGone(url)) {
+      // Same helpful page as for a wrong address, with the status "gone for good".
+      const res = await requestHandler(new Request(new URL("/page-is-gone", url), { headers: request.headers }));
+      return protect(new Response(res.body, { status: 410, headers: res.headers }), url);
+    }
+    const target = redirectTarget(url);
+    if (target) return protect(new Response(null, { status: 301, headers: { Location: target } }), url);
+  }
+  return protect(await requestHandler(request), url);
 }
 
 export default {
@@ -188,6 +203,6 @@ export default {
     if (request.method === "POST" && url.pathname === "/api/host-event") {
       return handleHostEvent(request, env, ctx);
     }
-    return page(request);
+    return page(request, url);
   },
 } satisfies ExportedHandler<Env>;

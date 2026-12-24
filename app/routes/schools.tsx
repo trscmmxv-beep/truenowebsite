@@ -1,21 +1,34 @@
 import type { Route } from "./+types/schools";
+import { Link } from "react-router";
+import { PageTitle } from "../components/PageTitle";
 import { SectionLabel } from "../components/SectionLabel";
 import { Reveal } from "../components/Reveal";
 import { Picture } from "../components/Picture";
 import { Button } from "../components/Button";
 import { EnquiryForm } from "../components/EnquiryForm";
-import { getProgrammes, getActiveCentres } from "../lib/content";
-import mpowerLogo from "../assets/logos/mpower-logo.png";
+import { getProgrammes, getActiveCentres, STATE_ORDER } from "../lib/content";
+import { cityHref } from "../lib/nav";
+import { serviceSchema } from "../lib/schema";
+import { seo } from "../lib/site";
+import mpowerLogo from "../assets/logos/mpower-logo-168.webp";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "For schools — Trueno Sports" },
-    {
-      name: "description",
-      content:
-        "A roller sports programme your PE department does not have to run. Trueno brings the coach, curriculum, safety protocol and event entries to your campus. Request a written proposal.",
-    },
-  ];
+  return seo({
+    path: "/schools",
+    title: "Skating Programme & Coach for Schools | Trueno Sports",
+    description:
+      "A skating programme your PE department does not have to run: certified coach, curriculum, skates, safety rules and event entries. Ask for a written proposal.",
+    jsonLd: [
+      serviceSchema({
+        path: "/schools",
+        name: "Skating programme for schools",
+        serviceType: "School sports programme",
+        description:
+          "Roller skating coaching on the school campus: coach, level-based curriculum, skates and protective gear, safety protocol, event entries and termly progress reports.",
+        areaServed: STATE_ORDER.map((name) => ({ type: "State", name })),
+      }),
+    ],
+  });
 }
 
 const TRUENO_PROVIDES = [
@@ -135,10 +148,9 @@ export default function Schools() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-carbon via-carbon/60 to-carbon/10" />
         <div className="relative z-10 mx-auto w-full max-w-[1200px] px-6 pb-16 pt-32 md:pb-24">
-          <SectionLabel onDark>For schools</SectionLabel>
-          <h1 className="max-w-4xl font-display text-[clamp(2.75rem,6.5vw,5.5rem)] font-extrabold leading-[0.95] text-white">
+          <PageTitle label="Skating programme for schools" className="text-[clamp(2.75rem,6.5vw,5.5rem)] leading-[0.95]">
             A roller sports programme your PE department <span className="text-thunder">does not have to run</span>
-          </h1>
+          </PageTitle>
           <p className="mt-6 max-w-2xl text-body text-white/85">
             Trueno brings the coach, the curriculum, the gear rule and the event entries. The
             school brings a surface, a slot and one staff contact. Running at {centres.length}{" "}
@@ -299,7 +311,9 @@ export default function Schools() {
                   <div className="absolute inset-x-0 bottom-0 p-5">
                     <p className="font-display text-2xl font-bold leading-none text-white">{centre.name}</p>
                     <p className="mt-1 text-sm text-white/75">
-                      {centre.city}, {centre.state}
+                      <Link to={cityHref(centre.city)} className="underline-offset-4 hover:text-thunder hover:underline">
+                        {centre.city}, {centre.state}
+                      </Link>
                     </p>
                   </div>
                 </div>
@@ -312,7 +326,7 @@ export default function Schools() {
             </div>
 
             <div className="mt-16 flex flex-col items-start gap-6 border border-line bg-mist p-8 sm:flex-row sm:items-center">
-              <img src={mpowerLogo} alt="M-Power" className="h-14 w-auto shrink-0 object-contain" />
+              <img src={mpowerLogo} alt="M-Power" width={224} height={168} loading="lazy" className="h-14 w-auto shrink-0 object-contain" />
               <div>
                 <p className="font-display text-sm font-bold uppercase tracking-[0.14em] text-red">
                   Strategic partner

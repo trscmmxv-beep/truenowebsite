@@ -33,3 +33,49 @@ export const CONTACT = {
   legalName: "Trueno Sports Management Private Limited",
   cin: "U92410CT2022PTC013244",
 } as const;
+
+/** Address of a city's own page. City names are the ones used in content/centres.json. */
+export function cityHref(city: string): string {
+  return `/skating-classes/${city.toLowerCase()}`;
+}
+
+// Text links in the footer. scripts/validate-content.ts checks that every one has a page.
+export const CITY_LINKS = [
+  "Durg",
+  "Bhilai",
+  "Raipur",
+  "Rajnandgaon",
+  "Mahasamund",
+  "Dhamtari",
+  "Kanker",
+  "Balaghat",
+  "Chhindwara",
+  "Gondia",
+  "Sambalpur",
+].map((city) => ({ label: city, href: cityHref(city) }));
+
+export const REGION_LINKS = [
+  { label: "All Chhattisgarh districts", href: "/skating-classes/chhattisgarh" },
+  { label: "Mumbai and Maharashtra", href: "/skating-classes/mumbai" },
+] as const;
+
+export const SPORT_LINKS = [
+  { label: "Learn to skate", href: "/programmes/learn-to-skate" },
+  { label: "Speed skating", href: "/programmes/speed-skating" },
+  { label: "Artistic skating", href: "/programmes/artistic-skating" },
+  { label: "Skateboarding", href: "/programmes/skateboarding" },
+  { label: "Slalom skating", href: "/programmes/slalom-skating" },
+] as const;
+
+export const MORE_LINKS = [
+  { label: "Guides for parents", href: "/guides" },
+  { label: "Sports management", href: "/sports-management" },
+] as const;
+
+/** Sport page for a slug in content/programmes.json. */
+export const SPORT_HREF: Record<string, string> = {
+  speed: "/programmes/speed-skating",
+  artistic: "/programmes/artistic-skating",
+  skateboarding: "/programmes/skateboarding",
+  slalom: "/programmes/slalom-skating",
+};

@@ -1,8 +1,14 @@
 import type { Route } from "./+types/terms";
 import { Reveal } from "../components/Reveal";
+import { seo } from "../lib/site";
 
 export function meta({}: Route.MetaArgs) {
-  return [{ title: "Terms and Conditions — Trueno Sports" }];
+  return seo({
+    path: "/terms",
+    title: "Terms and Conditions | Trueno Sports",
+    description:
+      "Terms for using the Trueno Sports website, enquiries, programmes and events. Trueno Sports Management Private Limited, Durg, Chhattisgarh.",
+  });
 }
 
 export default function Terms() {

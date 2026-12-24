@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import { Picture } from "./Picture";
+import { SPORT_HREF } from "../lib/nav";
 import type { Programme } from "../lib/schemas";
 
 // Photo-first discipline card. Index in red, name in thunder on hover, one line of copy.
@@ -14,12 +15,12 @@ export function SportCard({
 }) {
   return (
     <Link
-      to={`/programmes#${programme.slug}`}
+      to={SPORT_HREF[programme.slug] ?? `/programmes#${programme.slug}`}
       className="group relative block aspect-[3/4] overflow-hidden bg-carbon text-white"
     >
       <Picture
         image={programme.image}
-        alt={`${programme.name} skating`}
+        alt={programme.slug === "skateboarding" ? "Skateboarding" : `${programme.name} skating`}
         sizes={sizes}
         className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
       />

@@ -3,15 +3,18 @@ import { useLocation, useNavigate } from "react-router";
 import type { Route } from "./+types/gallery";
 import { Reveal } from "../components/Reveal";
 import { AlbumGrid } from "../components/AlbumGrid";
-import { SectionLabel } from "../components/SectionLabel";
+import { PageTitle } from "../components/PageTitle";
 import { getGallery } from "../lib/content";
+import { seo } from "../lib/site";
 import type { GalleryAlbum } from "../lib/schemas";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Gallery — Trueno Sports" },
-    { name: "description", content: "Training sessions, camps and championships across the Trueno centres." },
-  ];
+  return seo({
+    path: "/gallery",
+    title: "Skating Photos: Camps and Championships | Trueno Sports",
+    description:
+      "Photos from Trueno skating camps in Durg, Rajnandgaon and Dhamtari, the M-Power Championship 2025 and the Chhattisgarh state championship 2024.",
+  });
 }
 
 // `hash` is the deep-link: /gallery#events, /gallery#camps, /gallery#training.
@@ -44,10 +47,9 @@ export default function Gallery() {
     <main>
       <section className="bg-carbon px-6 pt-16 pb-12 text-white md:pt-24 md:pb-16">
         <div className="mx-auto max-w-[1200px]">
-          <SectionLabel onDark>Gallery</SectionLabel>
-          <h1 className="max-w-4xl font-display text-h1 font-extrabold text-white">
+          <PageTitle label="Skating photos: camps and championships">
             Wheels down. <span className="text-thunder">Cameras up.</span>
-          </h1>
+          </PageTitle>
           <p className="mt-6 max-w-2xl text-body text-white/80">
             Every album here is a real session or a real event — no stock, no staging. Tap an
             album to open it.
@@ -81,7 +83,8 @@ export default function Gallery() {
                 ))}
               </div>
             )}
-            <AlbumGrid albums={filtered} columns={3} />
+            <h2 className="sr-only">Albums</h2>
+            <AlbumGrid albums={filtered} columns={3} onFirstScreen />
           </div>
         </section>
       </Reveal>
