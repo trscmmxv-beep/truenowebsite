@@ -1,11 +1,10 @@
 import { createRequestHandler } from "react-router";
 import { ContactSchema, EnquirySchema, HostEventSchema, type Enquiry, type HostEvent } from "../app/lib/schemas";
 import { isGone, isTestHost, redirectTarget } from "./redirects";
-import { verifyTurnstile } from "./turnstile";
+import { refuse } from "./guard";
 import { appendEnquiryRow, appendHostEventRow } from "./google-sheets";
 import {
   sendContactNotification,
-  sendEnquiryAutoReply,
   sendEnquiryNotification,
   sendHostEventNotification,
 } from "./email";
@@ -15,20 +14,11 @@ const requestHandler = createRequestHandler(
   import.meta.env.MODE,
 );
 
-// BUILD-SPEC.md §7.3 steps 3–4 — run in the background so a slow Sheets call
-// never delays the response, and the notification still fires if the Sheets
-// append fails (losing a lead to a Sheets outage is the costly failure mode).
-async function recordAndNotify(env: Env, enquiry: Enquiry): Promise<void> {
-  try {
-    await appendEnquiryRow(env, enquiry);
-  } catch (err) {
-    console.error("Sheets append failed", err);
-  }
-  try {
-    await sendEnquiryNotification(env, enquiry);
-  } catch (err) {
-    console.error("Enquiry notification email failed", err);
-  }
+// The email to the owner is what counts, so the visitor is told "sent" only after it was accepted.
+// The Google Sheet is a second copy, written in the background once it has been set up.
+function alsoInSheet(ctx: ExecutionContext, env: Env, write: () => Promise<void>) {
+  if (!env.GOOGLE_SA_KEY || !env.SHEET_ID) return;
+  ctx.waitUntil(write().catch((err) => console.error("Sheets append failed", err)));
 }
 
 async function handleEnquiry(
@@ -40,18 +30,11 @@ async function handleEnquiry(
   if (!body || typeof body !== "object") {
     return new Response(null, { status: 400 });
   }
-  const { turnstileToken, ...fields } = body as Record<string, unknown>;
+  const { guard, ...fields } = body as Record<string, unknown>;
 
-  // 1. Verify Cloudflare Turnstile token. Reject silently on failure.
-  if (typeof turnstileToken !== "string") {
-    return new Response(null, { status: 400 });
-  }
-  const verified = await verifyTurnstile(
-    turnstileToken,
-    env.TURNSTILE_SECRET,
-    request.headers.get("CF-Connecting-IP"),
-  );
-  if (!verified) {
+  const reason = await refuse(request, env, guard);
+  if (reason) {
+    console.warn("Form refused:", reason);
     return new Response(null, { status: 400 });
   }
 
@@ -62,33 +45,17 @@ async function handleEnquiry(
   }
   const enquiry = result.data;
 
-  // 3-4. Sheets append + notification email, backgrounded.
-  ctx.waitUntil(recordAndNotify(env, enquiry));
-
-  // 5. Auto-reply to the enquirer — failure here shouldn't fail the request,
-  // since the lead is already captured by step 3-4 above.
+  // 3. Copy in the sheet, email to the owner.
+  alsoInSheet(ctx, env, () => appendEnquiryRow(env, enquiry));
   try {
-    await sendEnquiryAutoReply(env, enquiry);
+    await sendEnquiryNotification(env, enquiry);
   } catch (err) {
-    console.error("Enquiry auto-reply failed", err);
+    console.error("Enquiry email failed", err);
+    return new Response(null, { status: 502 });
   }
 
-  // 6. Done — client redirects to /thank-you/proposal.
+  // 4. Done — client redirects to /thank-you/proposal.
   return Response.json({ ok: true });
-}
-
-// §7.3 "POST /api/host-event — same pattern, different fields and sheet tab."
-async function recordAndNotifyHostEvent(env: Env, hostEvent: HostEvent): Promise<void> {
-  try {
-    await appendHostEventRow(env, hostEvent);
-  } catch (err) {
-    console.error("Sheets append failed", err);
-  }
-  try {
-    await sendHostEventNotification(env, hostEvent);
-  } catch (err) {
-    console.error("Host-event notification email failed", err);
-  }
 }
 
 async function handleHostEvent(
@@ -100,17 +67,11 @@ async function handleHostEvent(
   if (!body || typeof body !== "object") {
     return new Response(null, { status: 400 });
   }
-  const { turnstileToken, ...fields } = body as Record<string, unknown>;
+  const { guard, ...fields } = body as Record<string, unknown>;
 
-  if (typeof turnstileToken !== "string") {
-    return new Response(null, { status: 400 });
-  }
-  const verified = await verifyTurnstile(
-    turnstileToken,
-    env.TURNSTILE_SECRET,
-    request.headers.get("CF-Connecting-IP"),
-  );
-  if (!verified) {
+  const reason = await refuse(request, env, guard);
+  if (reason) {
+    console.warn("Form refused:", reason);
     return new Response(null, { status: 400 });
   }
 
@@ -119,7 +80,13 @@ async function handleHostEvent(
     return new Response(null, { status: 400 });
   }
 
-  ctx.waitUntil(recordAndNotifyHostEvent(env, result.data));
+  alsoInSheet(ctx, env, () => appendHostEventRow(env, result.data));
+  try {
+    await sendHostEventNotification(env, result.data);
+  } catch (err) {
+    console.error("Host-event email failed", err);
+    return new Response(null, { status: 502 });
+  }
 
   return Response.json({ ok: true });
 }
@@ -131,17 +98,11 @@ async function handleContact(request: Request, env: Env): Promise<Response> {
   if (!body || typeof body !== "object") {
     return new Response(null, { status: 400 });
   }
-  const { turnstileToken, ...fields } = body as Record<string, unknown>;
+  const { guard, ...fields } = body as Record<string, unknown>;
 
-  if (typeof turnstileToken !== "string") {
-    return new Response(null, { status: 400 });
-  }
-  const verified = await verifyTurnstile(
-    turnstileToken,
-    env.TURNSTILE_SECRET,
-    request.headers.get("CF-Connecting-IP"),
-  );
-  if (!verified) {
+  const reason = await refuse(request, env, guard);
+  if (reason) {
+    console.warn("Form refused:", reason);
     return new Response(null, { status: 400 });
   }
 

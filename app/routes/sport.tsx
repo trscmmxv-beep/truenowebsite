@@ -124,7 +124,7 @@ export default function Sport({ loaderData }: Route.ComponentProps) {
           ) : (
             <dl className="grid gap-6">
               {[
-                { term: "Age", detail: "4 and up" },
+                { term: "Age", detail: "3 and up" },
                 { term: "Time", detail: "3 to 4 months" },
                 { term: "Goal", detail: "Move and stop without help" },
               ].map((item) => (

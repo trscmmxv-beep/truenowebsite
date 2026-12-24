@@ -1,7 +1,7 @@
 import type { Contact, Enquiry, HostEvent } from "../app/lib/schemas";
-import { OFFICE_EMAIL, OWNER_EMAIL, STATE_COORDINATOR_EMAIL } from "./config";
+import { OWNER_EMAIL } from "./config";
 
-const FROM = "Trueno Sports <hola@truenosports.com>";
+const FROM = { name: "Trueno website", email: "hola@truenosports.com" };
 
 // What a visitor types is shown as plain text. It can never become a link, a picture or code in the email.
 function esc(value: unknown): string {
@@ -14,31 +14,13 @@ function esc(value: unknown): string {
 }
 const oneLine = (value: string) => value.replace(/\s+/g, " ").trim().slice(0, 120);
 
-function teamInbox(state: string): string[] {
-  return [...new Set([OWNER_EMAIL, OFFICE_EMAIL, STATE_COORDINATOR_EMAIL[state]].filter(Boolean))];
+// Cloudflare Email Service. Free, because it writes only to the owner's confirmed address.
+async function sendToOwner(env: Env, mail: { subject: string; html: string; replyTo: string }): Promise<void> {
+  await env.EMAIL.send({ from: FROM, to: OWNER_EMAIL, ...mail });
 }
 
-async function sendEmail(
-  env: Env,
-  payload: { to: string[]; subject: string; html: string; reply_to?: string },
-): Promise<void> {
-  const res = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${env.RESEND_KEY}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ from: FROM, ...payload }),
-  });
-  if (!res.ok) {
-    throw new Error(`Resend send failed: ${res.status} ${await res.text()}`);
-  }
-}
-
-// BUILD-SPEC.md §7.3 step 4 — notify the owner, hola@ and the state coordinator.
+// From the school form. Replying to the email answers the school.
 export async function sendEnquiryNotification(env: Env, enquiry: Enquiry): Promise<void> {
-  const to = teamInbox(enquiry.state);
-
   const html = `
     <h2>New enquiry: ${esc(enquiry.institutionName)}</h2>
     <ul>
@@ -55,30 +37,11 @@ export async function sendEnquiryNotification(env: Env, enquiry: Enquiry): Promi
     </ul>
   `;
 
-  await sendEmail(env, { to, subject: `New enquiry: ${oneLine(enquiry.institutionName)}`, html, reply_to: enquiry.email });
-}
-
-// BUILD-SPEC.md §7.3 step 5 — auto-reply to the enquirer.
-// [TK: PDF not yet supplied] — attach the company profile PDF here once it exists.
-export async function sendEnquiryAutoReply(env: Env, enquiry: Enquiry): Promise<void> {
-  const html = `
-    <p>Hi ${esc(enquiry.contactName)},</p>
-    <p>Thanks for reaching out to Trueno Sports about ${esc(enquiry.programme)}. We've received your
-    enquiry and someone from our team will get back to you shortly.</p>
-    <p>— Trueno Sports</p>
-  `;
-
-  await sendEmail(env, {
-    to: [enquiry.email],
-    subject: "Thanks for your enquiry — Trueno Sports",
-    html,
-  });
+  await sendToOwner(env, { subject: `New enquiry: ${oneLine(enquiry.institutionName)}`, html, replyTo: enquiry.email });
 }
 
 // §7.3 "POST /api/host-event — same pattern, different fields and sheet tab."
 export async function sendHostEventNotification(env: Env, hostEvent: HostEvent): Promise<void> {
-  const to = teamInbox(hostEvent.state);
-
   const html = `
     <h2>New host-event request: ${esc(hostEvent.organisation)}</h2>
     <ul>
@@ -93,11 +56,10 @@ export async function sendHostEventNotification(env: Env, hostEvent: HostEvent):
     </ul>
   `;
 
-  await sendEmail(env, {
-    to,
+  await sendToOwner(env, {
     subject: `New host-event request: ${oneLine(hostEvent.organisation)}`,
     html,
-    reply_to: hostEvent.email,
+    replyTo: hostEvent.email,
   });
 }
 
@@ -114,10 +76,9 @@ export async function sendContactNotification(env: Env, contact: Contact): Promi
     <p style="white-space:pre-line">${esc(contact.message)}</p>
   `;
 
-  await sendEmail(env, {
-    to: teamInbox(contact.state),
+  await sendToOwner(env, {
     subject: `New website message: ${oneLine(contact.name)}`,
     html,
-    reply_to: contact.email,
+    replyTo: contact.email,
   });
 }

@@ -6,11 +6,11 @@
     "imageAlt": "A child on inline skates learning to balance",
     "serviceType": "Roller skating classes for beginners",
     "title": "Roller Skating Classes for Kids & Beginners | Trueno Sports",
-    "description": "Roller skating classes for beginners from age 4: balance, safe falling and a real stop in 3–4 months. Evening batches in Chhattisgarh, MP, Gondia, Sambalpur.",
+    "description": "Roller skating classes for beginners from age 3: balance, safe falling and a real stop in 3–4 months. Evening batches in Chhattisgarh, MP, Gondia, Sambalpur.",
     "label": "Roller skating classes for kids and beginners",
     "headline": "First, {learn to stop.}",
-    "intro": "Every Trueno skater starts at this level, whatever sport comes later. It is for age 4 and up and takes about three to four months. At the end a child can move and stop without help.",
-    "updated": "2026-12-23",
+    "intro": "Every Trueno skater starts at this level, whatever sport comes later. It is for age 3 and up and takes about three to four months. At the end a child can move and stop without help.",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "What happens in the first level",
@@ -47,7 +47,7 @@
     ],
     "questions": [
       { "question": "How long does it take a child to learn skating?", "answer": "Plan for three to four months of regular evening practice to finish the first level. Some children need less time, some need more." },
-      { "question": "My child is three. Is that too early?", "answer": "Learn to Skate is planned for age 4 and up. Some three-year-olds are ready and many are not. Message us and ask the coach at your centre." },
+      { "question": "My child is three. Is that too early?", "answer": "No. Trueno takes children from 3. At that age some are ready for a group at once and others need a little longer, so the coach looks at each child." },
       { "question": "Is roller skating safe for children?", "answer": "Children do fall, so the first lessons teach how to fall. Helmet, knee pads, elbow pads and wrist guards are compulsory in every session, and we check the surface before a programme starts." },
       { "question": "How much do the classes cost?", "answer": "Fees are paid monthly or yearly in our app. Send us your child's age and your nearest centre on WhatsApp and we tell you the current fee." }
     ]
@@ -65,13 +65,13 @@
     "label": "Speed roller skating coaching, inline and quad",
     "headline": "Race the clock. {Then race the field.}",
     "intro": "Speed skating is Trueno's home sport and is taught at every one of our centres. We coach it from a first push to a timed race, and we enter each skater in the right event at the right time.",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "Inline or quad?",
         "blocks": [
           { "type": "p", "text": "Speed skating is raced on both. Inline skates carry their wheels in one line. Quad skates have four wheels in two pairs. The Roller Skating Federation of India holds separate races for each, and [an inline skater may not enter the quad races](https://indiaskate.com/wp-content/uploads/2025/05/9thnrsc25.pdf), or the other way round." },
-          { "type": "p", "text": "Many children begin on tenacity or quad skates and change later. Racing skates cost real money, so talk to the coach before you buy a pair." }
+          { "type": "p", "text": "We coach on tenacity, quad and inline skates. Many children begin on tenacity or quad skates and change later. Racing skates cost real money, so talk to the coach before you buy a pair." }
         ]
       },
       {
@@ -96,7 +96,7 @@
       }
     ],
     "questions": [
-      { "question": "At what age can a child start speed skating?", "answer": "Trueno takes speed skaters from age 3. Most children start with the first level, Learn to Skate, at about 4. The competitive squad takes skaters from 8." },
+      { "question": "At what age can a child start speed skating?", "answer": "Trueno takes speed skaters from age 3. They start with the first level, Learn to Skate. The competitive squad takes skaters from 8." },
       { "question": "Do I need racing skates at the beginning?", "answer": "No. Racing skates come later, when stance, corners and stopping are safe. The coach tells you when." },
       { "question": "Is speed skating the same as roller skating?", "answer": "Speed skating is one of the roller sports. Artistic skating, skateboarding and slalom are others. All of them begin with the same basics." }
     ]
@@ -114,7 +114,7 @@
     "label": "Artistic roller skating classes",
     "headline": "Strength, balance {and a routine to music.}",
     "intro": "Artistic skating turns edges, spins, jumps and footwork into a programme set to music. It needs the strength of a gymnast and the timing of a dancer. We teach it from age 5.",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "Is it the right sport for my child?",
@@ -154,7 +154,7 @@
     "label": "Skateboarding classes for kids and beginners",
     "headline": "An Olympic sport. {Coached, not copied from videos.}",
     "intro": "Skateboarding has been an Olympic sport since Tokyo 2020. We coach it the way we coach skating: helmet on, skills in order, falls practised before tricks are tried.",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "Why we start at six",
@@ -200,11 +200,11 @@
     "imageAlt": "Skating practice through a line of cones",
     "serviceType": "Inline slalom and freestyle skating coaching",
     "title": "Inline Slalom & Freestyle Skating Classes | Trueno Sports",
-    "description": "Freestyle slalom on inline skates from age 5: cone lines, spins and clean runs. Taught in Trueno clinics and camps. Ask for the next one near you.",
+    "description": "Freestyle slalom on inline skates from age 5: cone lines, spins and clean runs. Taught in Durg, and in clinics and camps in other cities.",
     "label": "Inline slalom and freestyle skating",
     "headline": "Twenty cones. {One line. No contact.}",
     "intro": "Freestyle slalom means skating through lines of cones and linking tricks without touching one. It rewards balance and patience over power, which makes it a good second sport for a speed skater.",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "sections": [
       {
         "heading": "How slalom works",
@@ -220,7 +220,7 @@
       }
     ],
     "questions": [
-      { "question": "Is there a weekly slalom batch?", "answer": "At the moment no centre has slalom on its weekly timetable. We teach it in clinics and camps. Message us and we tell you when the next one is planned." },
+      { "question": "Where can my child learn slalom?", "answer": "In [Durg](/skating-classes/durg). Message us and we tell you the centre and the time. In other cities we teach it in clinics and camps." },
       { "question": "From what age?", "answer": "From about 5, once a child can balance and stop." }
     ]
   }
